@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "d10565c0fbdd15f99019c876e27fd6dbc8e950a9abb3c3a8f73c423ba4883da8"
+hash = "17b62f36fa883969de77abd79d81d175bfe6a41e822f3cc97d25f74336812b58"
 
 [[files]]
 file = "config/fancymenu/assets/icon.icns"
@@ -18,7 +18,7 @@ hash = "346095ae6bb4cdf38c797704f969588d15f6ba2bee08d27f7e7d178d3612da6b"
 
 [[files]]
 file = "config/fancymenu/assets/texts/appreciation.txt"
-hash = "e7282ebc013dfe12d2718616ccf4efc84e2906f4502bc27a282b569d0f52d093"
+hash = "7620a86933cd8ab3f8bde7f87a9ffc5d11ae9f0b0298626744c02c87bf1fef2c"
 
 [[files]]
 file = "config/fancymenu/assets/texts/bg_bg.txt"
@@ -142,7 +142,7 @@ hash = "a3d802ec0cd91fa05d5d0117995159c9d1f5a7cc21ca4bc31f1d669b2948eb65"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "3726a25588b3e9d8162e66206b0b3c2ebba1df1d1c880d59f19da06e86dcf139"
+hash = "c09bd4aa9671f0655bfeb7d4c0b13ef79627f74786c976947bf2e98638bfc319"
 
 [[files]]
 file = "config/fancymenu/customization/accessibility.txt"
@@ -178,7 +178,7 @@ hash = "67a6d415a8e33cade31f053bea77db0a196326ebd7ab7d8571e4f7029d08908d"
 
 [[files]]
 file = "config/fancymenu/customization/br_social.txt"
-hash = "35ccf904799ac0a759cc115f43f4adbe986f79de05977abb1deef93a2201cea3"
+hash = "d1e47abff0b13097ce3cb227f5c9a16f880fa370ebe0c2e9c1e4c825b27adf19"
 
 [[files]]
 file = "config/fancymenu/customization/brewing_stand.txt"
@@ -223,14 +223,6 @@ hash = "6744c06ca7c6421458eaeee2e2abc56220375b82f2fc4acbfe9be71a32dca7d8"
 [[files]]
 file = "config/fancymenu/customization/creative_inventory.txt"
 hash = "ef51e153fb92cae771e63529ca73afe581b25589e2adb84dde764ae85843c440"
-
-[[files]]
-file = "config/fancymenu/customization/credits.txt"
-hash = "0c5663a0af5be570022aad3a77b661243665486ba6459fc498b7db2ec42d7eed"
-
-[[files]]
-file = "config/fancymenu/customization/debug_info.txt"
-hash = "403192ae5a1d6464ce8e2b5e015d8c17b05b8043ca61e7aabaef5622ab51446c"
 
 [[files]]
 file = "config/fancymenu/customization/dispenser.txt"
@@ -322,7 +314,7 @@ hash = "3109ce99d7d009e5906dfcf4680a383e99b6c0b3a76883b164d6bbc46307001f"
 
 [[files]]
 file = "config/fancymenu/customization/main_menu.txt"
-hash = "778bbacd4132ddf1eb60dc77e67d5a3010ce766dab558de1669a57a8a8c1795f"
+hash = "970d4ab77b2dc183ad62c477a2c5ded77b9d4e0076591201cefe7813b4f3ffd7"
 
 [[files]]
 file = "config/fancymenu/customization/merchant.txt"
@@ -350,15 +342,15 @@ hash = "3afb93a9ca33035fcc36d4a319a7b715cf33edffd840f9671767efa705e7de34"
 
 [[files]]
 file = "config/fancymenu/customization/options.txt"
-hash = "2ddacd6e8271053e1c64c198a28a88e3b87179e7f10480db3ee8e04e12f1c3e1"
+hash = "4b207b52bf8c72a5d363e66c0aa1cae66e55556be68936c07e8ce838039e12b9"
 
 [[files]]
 file = "config/fancymenu/customization/pack_selection.txt"
-hash = "77ebf9769655e772a5d589c6cf2d46c0320fdaba18c212cbfc185275164cd01c"
+hash = "fbcfcc13ae47065cd695807d91794e0f3e39749221bbfcb3a64ca47b0dbea4d8"
 
 [[files]]
 file = "config/fancymenu/customization/pause.txt"
-hash = "ac692b5cc04cd6550d7f2de8129d5f2f1deafe8b9ac1eb20cd1be9abb893e66b"
+hash = "ee58ac1590a5b18f7bfef12c7b86215a81d7d7cf766cc91da7dda5e7343c578e"
 
 [[files]]
 file = "config/fancymenu/customization/play.txt"
@@ -374,7 +366,7 @@ hash = "896b8e267cdaf6766a2b4c3ffc6571004cebaa4c928f50c1d31675743dfa344c"
 
 [[files]]
 file = "config/fancymenu/customization/realms_description.txt"
-hash = "309420452d993554da37bfd6e614179e2589899c8c8bb5bfe2e586b318d9b11b"
+hash = "d6ed88462c90fafa97099ba7aaca8b44337ac11765cb3840c758180f3bb55e92"
 
 [[files]]
 file = "config/fancymenu/customization/realms_main.txt"
@@ -394,7 +386,7 @@ hash = "c334a3374157e9b36b9cc07d6b527694daa9a11f25a349279725c2583fb6c53b"
 
 [[files]]
 file = "config/fancymenu/customization/safety.txt"
-hash = "cebc72dff99c969f33802fd5a49ec37b71428edf36809594f8345168e9b6b027"
+hash = "049914e9203f1fda67d3887f092e96bc0c1f82773ce91b218a6c0e9c7f72274b"
 
 [[files]]
 file = "config/fancymenu/customization/screenshots.txt"
@@ -437,8 +429,12 @@ file = "config/fancymenu/customization/stonecutter.txt"
 hash = "feba9a51692d307dd47b58dbf0bc88694600a272c355ecb36c6c382db72f8dbc"
 
 [[files]]
+file = "config/fancymenu/customization/win.txt"
+hash = "a4762dfc26fc552284cc3676dd9fc0466fe96cae2778df0f7b7b7e5f7b9b29a9"
+
+[[files]]
 file = "config/fancymenu/listener_instances.txt"
-hash = "4cf4e2e25340e0c5648a70d69057cefa04287a2f42b8d97ceefe9938c132a7a0"
+hash = "aa638c7fcbcc9573f5552acfcbb45a10aae6754f8510ba6254af305e07770374"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -446,11 +442,27 @@ hash = "4d45ad80045d9023ae5f309f68bcd75273bd2ea2e379cc66bf899a3d2cdb08bf"
 
 [[files]]
 file = "config/fancymenu/user_variables.db"
-hash = "abc3041827ac418909011255b8663db9e7cecb6367f0f998e4f33b05c27d7be2"
+hash = "4f7c9c3f8da92d5cd6bbec5081c3d290abcbc9c73e5d1e289f5b86f71f7215f7"
 
 [[files]]
 file = "config/inventory_item_groups.json"
 hash = "1191e971896e124ed976a49716e2516def376c18bcd80e3985350753687bcb8b"
+
+[[files]]
+file = "config/packed_packs/config.json"
+hash = "d3addc84093bb032eb03146a451113accafc20f96c27ca1d395d3e85311fc131"
+
+[[files]]
+file = "config/packed_packs/config.meta.json"
+hash = "77fab3655dc8713f672ea671caa611cb05b1f6d14f863976ba5858b00db33b8c"
+
+[[files]]
+file = "config/packed_packs/profiles/datapacks/Default.profile.json"
+hash = "5b97413873bd6cd19e045bf47be01a5cfbca989dc3d8dda98f06420fdb30a5d6"
+
+[[files]]
+file = "config/packed_packs/profiles/resourcepacks/Default.profile.json"
+hash = "ee1eb556625b7cf9dd8530fc381d57b759a2ec9b6c3c1b0ca74470b1e4cd7483"
 
 [[files]]
 file = "config/recreative/construction.json"
@@ -481,16 +493,12 @@ file = "config/recreative_settings.json"
 hash = "1b15dfab2f72e46496afb21d7518c43ff94d2458f9bc00ffb02930173c0a5d3b"
 
 [[files]]
-file = "config/resourcepackoverrides.json"
-hash = "8bdd59448af430bb52f86a4de3cf179194634a68eba62cf19760bdd8a180abb7"
+file = "config/stacknator.json"
+hash = "e97814e62ba98e00c69e8bc85f6349f05d31027fc27de5848f7da5f89948d1f1"
 
 [[files]]
 file = "config/yosbr/config/BBEConfig.json"
 hash = "05d92a95f44087a37bebb1514850fb6aa18657031a4ae3652f7e942997c7dd59"
-
-[[files]]
-file = "config/yosbr/config/NoChatReports/NCR-Client.json"
-hash = "251eb9cb329c2400aab53e34a1c4bcf441afa8dddabe7387384a4a461fdcb2c6"
 
 [[files]]
 file = "config/yosbr/config/accurateblockplacement.properties"
@@ -507,6 +515,10 @@ hash = "ce1c2ec46ba0f91eaa54aadf60871b36e9479c529eb5e90106634928559561af"
 [[files]]
 file = "config/yosbr/config/bettergrass.json"
 hash = "ffcec5d9458e9e28f244743adf2c15c70d5c8ecaf7c8f2e7e3fa02759b369848"
+
+[[files]]
+file = "config/yosbr/config/block_dithering.json5"
+hash = "e0e51e650bed5033c6efcb9e1a0876af6b7b4c5cd16c4246ba89f87617ed4131"
 
 [[files]]
 file = "config/yosbr/config/blocky-bubbles.json"
@@ -554,7 +566,7 @@ hash = "5ea32326da3e82c3cf04f11136a750bc5984bf17b0dac19033393184bf91e692"
 
 [[files]]
 file = "config/yosbr/config/fabric_loader_dependencies.json"
-hash = "d10565c0fbdd15f99019c876e27fd6dbc8e950a9abb3c3a8f73c423ba4883da8"
+hash = "17b62f36fa883969de77abd79d81d175bfe6a41e822f3cc97d25f74336812b58"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/assets/icon.icns"
@@ -570,7 +582,7 @@ hash = "346095ae6bb4cdf38c797704f969588d15f6ba2bee08d27f7e7d178d3612da6b"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/assets/texts/appreciation.txt"
-hash = "e7282ebc013dfe12d2718616ccf4efc84e2906f4502bc27a282b569d0f52d093"
+hash = "7620a86933cd8ab3f8bde7f87a9ffc5d11ae9f0b0298626744c02c87bf1fef2c"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/assets/texts/bg_bg.txt"
@@ -694,7 +706,7 @@ hash = "a3d802ec0cd91fa05d5d0117995159c9d1f5a7cc21ca4bc31f1d669b2948eb65"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customizablemenus.txt"
-hash = "3726a25588b3e9d8162e66206b0b3c2ebba1df1d1c880d59f19da06e86dcf139"
+hash = "c09bd4aa9671f0655bfeb7d4c0b13ef79627f74786c976947bf2e98638bfc319"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/accessibility.txt"
@@ -730,7 +742,7 @@ hash = "67a6d415a8e33cade31f053bea77db0a196326ebd7ab7d8571e4f7029d08908d"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/br_social.txt"
-hash = "35ccf904799ac0a759cc115f43f4adbe986f79de05977abb1deef93a2201cea3"
+hash = "d1e47abff0b13097ce3cb227f5c9a16f880fa370ebe0c2e9c1e4c825b27adf19"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/brewing_stand.txt"
@@ -775,14 +787,6 @@ hash = "6744c06ca7c6421458eaeee2e2abc56220375b82f2fc4acbfe9be71a32dca7d8"
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/creative_inventory.txt"
 hash = "ef51e153fb92cae771e63529ca73afe581b25589e2adb84dde764ae85843c440"
-
-[[files]]
-file = "config/yosbr/config/fancymenu/customization/credits.txt"
-hash = "0c5663a0af5be570022aad3a77b661243665486ba6459fc498b7db2ec42d7eed"
-
-[[files]]
-file = "config/yosbr/config/fancymenu/customization/debug_info.txt"
-hash = "403192ae5a1d6464ce8e2b5e015d8c17b05b8043ca61e7aabaef5622ab51446c"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/dispenser.txt"
@@ -874,7 +878,7 @@ hash = "3109ce99d7d009e5906dfcf4680a383e99b6c0b3a76883b164d6bbc46307001f"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/main_menu.txt"
-hash = "778bbacd4132ddf1eb60dc77e67d5a3010ce766dab558de1669a57a8a8c1795f"
+hash = "970d4ab77b2dc183ad62c477a2c5ded77b9d4e0076591201cefe7813b4f3ffd7"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/merchant.txt"
@@ -902,15 +906,15 @@ hash = "3afb93a9ca33035fcc36d4a319a7b715cf33edffd840f9671767efa705e7de34"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/options.txt"
-hash = "2ddacd6e8271053e1c64c198a28a88e3b87179e7f10480db3ee8e04e12f1c3e1"
+hash = "4b207b52bf8c72a5d363e66c0aa1cae66e55556be68936c07e8ce838039e12b9"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/pack_selection.txt"
-hash = "77ebf9769655e772a5d589c6cf2d46c0320fdaba18c212cbfc185275164cd01c"
+hash = "fbcfcc13ae47065cd695807d91794e0f3e39749221bbfcb3a64ca47b0dbea4d8"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/pause.txt"
-hash = "ac692b5cc04cd6550d7f2de8129d5f2f1deafe8b9ac1eb20cd1be9abb893e66b"
+hash = "ee58ac1590a5b18f7bfef12c7b86215a81d7d7cf766cc91da7dda5e7343c578e"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/play.txt"
@@ -926,7 +930,7 @@ hash = "896b8e267cdaf6766a2b4c3ffc6571004cebaa4c928f50c1d31675743dfa344c"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/realms_description.txt"
-hash = "309420452d993554da37bfd6e614179e2589899c8c8bb5bfe2e586b318d9b11b"
+hash = "d6ed88462c90fafa97099ba7aaca8b44337ac11765cb3840c758180f3bb55e92"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/realms_main.txt"
@@ -946,7 +950,7 @@ hash = "c334a3374157e9b36b9cc07d6b527694daa9a11f25a349279725c2583fb6c53b"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/safety.txt"
-hash = "cebc72dff99c969f33802fd5a49ec37b71428edf36809594f8345168e9b6b027"
+hash = "049914e9203f1fda67d3887f092e96bc0c1f82773ce91b218a6c0e9c7f72274b"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/customization/screenshots.txt"
@@ -989,8 +993,12 @@ file = "config/yosbr/config/fancymenu/customization/stonecutter.txt"
 hash = "feba9a51692d307dd47b58dbf0bc88694600a272c355ecb36c6c382db72f8dbc"
 
 [[files]]
+file = "config/yosbr/config/fancymenu/customization/win.txt"
+hash = "a4762dfc26fc552284cc3676dd9fc0466fe96cae2778df0f7b7b7e5f7b9b29a9"
+
+[[files]]
 file = "config/yosbr/config/fancymenu/listener_instances.txt"
-hash = "4cf4e2e25340e0c5648a70d69057cefa04287a2f42b8d97ceefe9938c132a7a0"
+hash = "aa638c7fcbcc9573f5552acfcbb45a10aae6754f8510ba6254af305e07770374"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/options.txt"
@@ -998,7 +1006,7 @@ hash = "4d45ad80045d9023ae5f309f68bcd75273bd2ea2e379cc66bf899a3d2cdb08bf"
 
 [[files]]
 file = "config/yosbr/config/fancymenu/user_variables.db"
-hash = "abc3041827ac418909011255b8663db9e7cecb6367f0f998e4f33b05c27d7be2"
+hash = "4f7c9c3f8da92d5cd6bbec5081c3d290abcbc9c73e5d1e289f5b86f71f7215f7"
 
 [[files]]
 file = "config/yosbr/config/ferritecore.mixin.properties"
@@ -1046,7 +1054,7 @@ hash = "57b848fb6d7c03b6124297de49b1e4cb169e74db042c74aecf79f035ae2f3980"
 
 [[files]]
 file = "config/yosbr/config/modernfix-mixins.properties"
-hash = "093d113ceb31607912668547a75059d9816859d0f8b93d4fb6be1af890d91929"
+hash = "46b9eaa32f14977cf3b163c96c4cd82418208b99e17b8f31c9b534984526df8d"
 
 [[files]]
 file = "config/yosbr/config/moreculling.toml"
@@ -1055,6 +1063,22 @@ hash = "c737e04ff3b4de9160e7e92ccabef92bd114ddc395c282eee589ac6814a2f2b1"
 [[files]]
 file = "config/yosbr/config/notenoughanimations.json"
 hash = "e123567dc800d023fc9235a0b68d30ed86b9cb460af54af33a6b896a38b2bc5d"
+
+[[files]]
+file = "config/yosbr/config/packed_packs/config.json"
+hash = "d3addc84093bb032eb03146a451113accafc20f96c27ca1d395d3e85311fc131"
+
+[[files]]
+file = "config/yosbr/config/packed_packs/config.meta.json"
+hash = "77fab3655dc8713f672ea671caa611cb05b1f6d14f863976ba5858b00db33b8c"
+
+[[files]]
+file = "config/yosbr/config/packed_packs/profiles/datapacks/Default.profile.json"
+hash = "5b97413873bd6cd19e045bf47be01a5cfbca989dc3d8dda98f06420fdb30a5d6"
+
+[[files]]
+file = "config/yosbr/config/packed_packs/profiles/resourcepacks/Default.profile.json"
+hash = "ee1eb556625b7cf9dd8530fc381d57b759a2ec9b6c3c1b0ca74470b1e4cd7483"
 
 [[files]]
 file = "config/yosbr/config/paperdoll-client.toml"
@@ -1093,10 +1117,6 @@ file = "config/yosbr/config/recreative_settings.json"
 hash = "1b15dfab2f72e46496afb21d7518c43ff94d2458f9bc00ffb02930173c0a5d3b"
 
 [[files]]
-file = "config/yosbr/config/resourcepackoverrides.json"
-hash = "8bdd59448af430bb52f86a4de3cf179194634a68eba62cf19760bdd8a180abb7"
-
-[[files]]
 file = "config/yosbr/config/resourcify.json"
 hash = "4cae3a2c2d9547f34fcb210e96d4e2621413b5f22055d131d17a5085e3a28b74"
 
@@ -1109,8 +1129,16 @@ file = "config/yosbr/config/smoothswapping.json"
 hash = "877fd2f7fc3605c4e64fae602e8c726fe226e56d67a123212d3b83c9ef5ec498"
 
 [[files]]
+file = "config/yosbr/config/snow.json"
+hash = "df4615f3a5426e1303c9d0241ebd5400edbfd94c02d9e97612dae31011529486"
+
+[[files]]
 file = "config/yosbr/config/sodium-shadowy-path-blocks-options.json"
 hash = "a5416a5b3f838c480b7bb507fec5346d00cecba0163505666500915c94d7e2e7"
+
+[[files]]
+file = "config/yosbr/config/stacknator.json"
+hash = "e97814e62ba98e00c69e8bc85f6349f05d31027fc27de5848f7da5f89948d1f1"
 
 [[files]]
 file = "config/yosbr/debug-profile.json"
@@ -1122,7 +1150,7 @@ hash = "6b0db2aad57bfdd47938e48f51e134560999db2f792024a2405150ec2a16f009"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "3c713d1776af0ac4df024cfeeba5ae49eeb5ee213441244f9e881c3b5ca053f3"
+hash = "4f3c1b8b3d996938a05f61a153a5e4b2208c568f0ca405a7a694b102e4fe0c68"
 
 [[files]]
 file = "config/yosbr/servers.dat"
@@ -1155,17 +1183,22 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "ef4828e5b33f6331ff869f2ff551e7f937e4f4ca5df0f5f8a995d8fa477a83c3"
+hash = "5e7a8a550f9e143b502c46aaeb13c02ea4ab60195cf0afe4a3480730a6815ee7"
 metafile = true
 
 [[files]]
 file = "mods/better-mc-screenshots.pw.toml"
-hash = "bde953dc03b39786ac99fe117001b25d9a895e0422771fce6ab9db9748e27a48"
+hash = "81ce27e1ffd482c6db8d41cf92ee89ed9631ff8b36f98bcc272b9b5f9714d3ee"
 metafile = true
 
 [[files]]
 file = "mods/bettergrassify.pw.toml"
 hash = "57791283291466d626b526aef786019522401efa5cea784a85c22e998463463c"
+metafile = true
+
+[[files]]
+file = "mods/block-dithering.pw.toml"
+hash = "57a1afdaa302976ee00da46cca26fc3de6f355fbbd7d7906b28ebac491c8522a"
 metafile = true
 
 [[files]]
@@ -1180,7 +1213,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "ee523cfd058b4d85cc6a231c9a35aecffc1441098fbde5254fc34919115a4f53"
+hash = "21d83b437d13e672c12f4760320c0b487ab8fbc6bd5f5a4a051ef54a44ebea21"
 metafile = true
 
 [[files]]
@@ -1195,12 +1228,12 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "2b9727522c90a979eb9671ad7c5421443d91391b0697d1772146e6bfa19cb3c1"
+hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
 metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "bb38c4ae112796466446767f7fb4143c82a8af4c4955c5b94003059e394806ff"
+hash = "20ae8988545ab254c96e59c61df18cfd7af58657a8e2badf2d9921af2481912a"
 metafile = true
 
 [[files]]
@@ -1215,7 +1248,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlify.pw.toml"
-hash = "d9cba6cac8489cdc81e42cec6e663cca1ee86e5314ff13feb90bacaaf386f31d"
+hash = "f886e4582262f730d0591eca04df9c540cd26f8ff5fc1e2a1f25851901bd533a"
 metafile = true
 
 [[files]]
@@ -1245,12 +1278,12 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "29f920b8bdac98a1a1d9e6454d0c3b4d0eb1f3779f2fea7b7df177b2163e5d61"
+hash = "de2e449e1257069f5b9570c66c52e30767b498c5722971a9f75a057794114d03"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "a4c31d16582621909eba9f06a34f03114d212c7e684c8dbc9991fb12a42e043b"
+hash = "d8561ff9c3bd2eeb7bb8121241f126c33725734719dcb4973bedeb97750260f8"
 metafile = true
 
 [[files]]
@@ -1260,7 +1293,7 @@ metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "f9413832c7a31ef293c50b269714d44bbacce4ef03ed933679a7e878ce3e4aed"
+hash = "1bace6e8a8298cb91c3387b20dfd4b283cf89b5bc388020943185a09896de3a0"
 metafile = true
 
 [[files]]
@@ -1335,12 +1368,12 @@ metafile = true
 
 [[files]]
 file = "mods/libjf.pw.toml"
-hash = "bed8aeaec1b9105540430b612aa921be357141c56f2887101f8bd9677e289bc2"
+hash = "d4a0b3fec096fc1e7c2fa54515216eba18284e7cff0a6d138bae98a71c839592"
 metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "a39389e4c813b70b984a0c8aed769825b32c321ee0b9aed1151d92cb38f77357"
+hash = "bae28aaf888e212a4310264a51e585aa252051fcc2467c309670c7786b923ee5"
 metafile = true
 
 [[files]]
@@ -1365,22 +1398,37 @@ metafile = true
 
 [[files]]
 file = "mods/moreculling.pw.toml"
-hash = "6859959461c25d035a508bd97e4ea9ddcc8241e37f1ea92e3b4d920f601913a4"
+hash = "b02c935ed3d808fb6bc3a89acb8ebe261ed175b86b2542d88d8b2c19240fc2f8"
+metafile = true
+
+[[files]]
+file = "mods/mossylib.pw.toml"
+hash = "4a0ffe77f6fd3cee063ede651145047076a1ffe9e21c0ca5860f827597d2e3d4"
+metafile = true
+
+[[files]]
+file = "mods/mru.pw.toml"
+hash = "78ab150a184232f30cc779f1f3de277586c98b2eb314f85dc228d235e6ea2528"
+metafile = true
+
+[[files]]
+file = "mods/natural-waters.pw.toml"
+hash = "4ff657d44ea9f03fcd0533bf067edf832ef94e84a1c76cda729a01568b3d6140"
 metafile = true
 
 [[files]]
 file = "mods/nmuk.pw.toml"
-hash = "720a1b286cd3e2acf48056bec41f75d912a6e977cf1bc91e9090648aae818870"
-metafile = true
-
-[[files]]
-file = "mods/no-chat-reports.pw.toml"
-hash = "54019b98e621d0ab792d7a2de0f8f2714660e367790b17ffa0ac902344166396"
+hash = "e1184879121ba606ba5284b5e99715ad19f504f1e3b66e448e9aeb6cd79d516b"
 metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "d60f63dffcf68f88d6abb0fabd2ba7246831929a41c1179744912d03e3ba28d3"
+hash = "353e7e6605f04764a8fc7f18d7e1833ffd23301f23509a85482654f467fb696f"
+metafile = true
+
+[[files]]
+file = "mods/packed-packs.pw.toml"
+hash = "a29f1cc2c5b977a8420aa76a3f32c6b68e8bcc82f9bfbbea1680d3c21069e026"
 metafile = true
 
 [[files]]
@@ -1390,12 +1438,12 @@ metafile = true
 
 [[files]]
 file = "mods/persistent-inventory-search.pw.toml"
-hash = "f7dfcb2286277f4ffd0ee954be342f46e42a0d29d2aaa1d81812c1928249cdc6"
+hash = "5abe372289d9a8a40329ab0db6943714d9d9172341d5825978ab28de42ea46fb"
 metafile = true
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
-hash = "1d781325cf9001dddce371f093e679e84e93024d62cc28e367343c4cc1d8ca04"
+hash = "61feaeb337fd86220304e66f63d1346339e6330c18a1a3f733a4ac12ddd840db"
 metafile = true
 
 [[files]]
@@ -1405,12 +1453,7 @@ metafile = true
 
 [[files]]
 file = "mods/recreative.pw.toml"
-hash = "909ccc83e349f8b462d0a1844180f4bc95486943cfd8fb35143cccce7280e1d6"
-metafile = true
-
-[[files]]
-file = "mods/resource-pack-overrides.pw.toml"
-hash = "27ef8e986efd4f8b6e20f9c104d19673b499b45578161883bd1ffc2926f4def0"
+hash = "1e0e684becdcc1eef3be020699f1bffc1f063d3374d957ff6a661a36f59be08e"
 metafile = true
 
 [[files]]
@@ -1454,13 +1497,18 @@ hash = "f5ae7a3c79400ff8903d8615a061cc872459de1eb60bab3d0ad0f2f37e50490f"
 metafile = true
 
 [[files]]
+file = "mods/snow.pw.toml"
+hash = "cd7383126cb34a071c02e660e6c916d7980fb11cd89dc8d17d2675176a04d6cc"
+metafile = true
+
+[[files]]
 file = "mods/sodium-shadowy-path-blocks.pw.toml"
 hash = "299f0224caf6863e058c48d6738ea544fa0a22f0f889c84dc27b5664ea0c24c6"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "bb4973c272697eed8d5d556420659b04c4f9c146c16b19c6162269e45c78f652"
+hash = "f561584f2ea7e3f9f5b5be73986e32b4c693cb8b0aaa987d936560051d953f55"
 metafile = true
 
 [[files]]
@@ -1470,17 +1518,22 @@ metafile = true
 
 [[files]]
 file = "mods/trident-killers.pw.toml"
-hash = "9d95b8b094ee3c204506068581fa764571c7ac43c7e851c3fdd9e39ce44e1d68"
+hash = "46066b7271f1c6f6b337eabd329bf661847ff9e99e5fe0102fdc3db5e46f789e"
 metafile = true
 
 [[files]]
 file = "mods/witherswrath.pw.toml"
-hash = "9ddc6813e7e6d1c9af374cac7504d1338d83071d65fb4a131874f22a5ab0eb78"
+hash = "f06c3d5f2795cf34366421ad209809c5459fd8696da182a73ed208444f735a10"
 metafile = true
 
 [[files]]
 file = "mods/xso.pw.toml"
 hash = "e8b0d6f80e008864df8525a2f416300b589d20f601aa32e01b4fc1387f38dbee"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "7b82bfcde20d2ac0fb158c003caf5288523272ca462f519864ee424912e4e4dd"
 metafile = true
 
 [[files]]
@@ -1490,7 +1543,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/bedrock-flavor.pw.toml"
-hash = "0808aa584bb149e72f2ae6331691470bc9fdc5355db034c8f1790f64ed16bb7b"
+hash = "0113542eb68ceee6600ef58052777bac54513d2714396ec9844eb951e49d5b9d"
 metafile = true
 
 [[files]]
@@ -1505,12 +1558,12 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/translations-for-sodium.pw.toml"
-hash = "c35023baaf723eeea67228e39ac96914a0dbcd667a53907b7665b0554355c888"
+hash = "3800f52d35bf45e48a2923831a54e3afc1df79dc723b431a6669c8df9d3fc32a"
 metafile = true
 
 [[files]]
 file = "resources/common/required/Bedrocking.zip"
-hash = "c24940ce2ce6a7fb2ae4d1594ecdcf961e0b0871431dbbc4bce5c1fb5ce0d06b"
+hash = "12954761502b450d817c21e4fe017812ea8044127bca3e8c3638a0f7cf6b813a"
 
 [[files]]
 file = "resources/datapack/optional/wasd-dyeable-shulkers.pw.toml"

@@ -19,7 +19,7 @@ element {
   instance_identifier = 14
   element_type = shape
   anchor_point = top-left
-  width = 222
+  width = 190
   stretch_y = true
   color = #313233
   stay_on_screen = false
@@ -31,20 +31,21 @@ element {
   anchor_point = element
   anchor_point_element = 14
   width = 1
-  x = 222
+  x = 190
   stretch_y = true
   color = #1e1e1f
   stay_on_screen = false
 }
 
 element {
-  element_type = image
+  element_type = shape
   anchor_point = element
-  anchor_point_element = 3
-  width = 2
-  x = 109
+  anchor_point_element = 16
+  width = 12
+  x = 178
   stretch_y = true
-  source = [source:location]fancymenu:textures/widget/v_bar.png
+  color = #434343
+  stay_on_screen = false
 }
 
 element {
@@ -95,34 +96,54 @@ element {
   base_color = #4c4c4c
 }
 
-vanilla_button {
-  instance_identifier = 504163
+element {
+  instance_identifier = 16
+  element_type = scroll_area
+  anchor_point = element
+  anchor_point_element = 14
+  width = 210
+  advanced_width = {"placeholder":"calc","values":{"expression":"{"placeholder":"elementwidth","values":{"id":"14"}} - 12","decimal":"true"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"} - 24","decimal":"true"}}
+  y = 25
+  scroll_bar_thickness = 10
+  content_height = 405
+  vertical_grabber_texture_normal = [source:location]minecraft:textures/gui/sprites/widget/slider_handle.png
+  vertical_grabber_texture_hover = [source:location]minecraft:textures/gui/sprites/widget/slider_handle_highlighted.png
+  reset_scroll_on_open = false
+}
+
+element {
+  instance_identifier = 17
+  element_type = custom_button
   anchor_point = top-left
-  width = 110
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
   height = 30
-  y = 31
+  y = 4
+  label = {"placeholder":"local","values":{"key":"options.accessibility"}}
+  label_base_color = #FFFFFFFF
+  label_alignment = left
+  label_scale = 1.0
   backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
   backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
-  nine_slice_custom_background = true
-  nine_slice_border_x = 3
-  nine_slice_border_y = 4
-  label_base_color = #FFFFFFFF
+  [executable_action_instance:18][action_type:mimicbutton] = options_screen:fancymenu_options_options.accessibility
 }
 
 element {
   instance_identifier = 3
   element_type = text_v2
   anchor_point = element
-  anchor_point_element = 504163
-  width = 110
-  height = 15
-  x = 1
-  y = 34
+  anchor_point_element = 17
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 16
+  x = 4
+  y = 40
   source = {"placeholder":"local","values":{"key":"bedrockreloaded.controls"}}
   source_mode = direct
-  shadow = false
+  markdown_style_text_color = #d0d1d4
+  background = false
   enable_scrolling = false
-  base_color = #d0d1d4
 }
 
 element {
@@ -130,179 +151,358 @@ element {
   element_type = image
   anchor_point = element
   anchor_point_element = 3
-  advanced_width = {"placeholder":"calc","values":{"decimal":"true","expression":"{"placeholder":"elementwidth","values":{"id":"3"}} + 6"}}
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
   height = 2
-  x = -6
+  x = -4
   y = 15
   source = [source:location]fancymenu:textures/widget/bar.png
 }
 
-vanilla_button {
-  instance_identifier = 504115
-  anchor_point = element
-  anchor_point_element = 15
-  width = 110
-  height = 30
-  x = 5
-  y = 2
-  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
-  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
-  nine_slice_custom_background = true
-  nine_slice_border_x = 3
-  nine_slice_border_y = 4
-  label = {"placeholder":"local","values":{"key":"options.controls"}}
-  label_base_color = #FFFFFFFF
-}
-
 element {
-  instance_identifier = 6
+  instance_identifier = 19
   element_type = custom_button
   anchor_point = element
-  anchor_point_element = 504115
-  width = 110
+  anchor_point_element = 15
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
   height = 30
-  y = 30
+  y = 2
+  label = {"placeholder":"local","values":{"key":"options.controls"}}
+  label_base_color = #FFFFFFFF
+  label_alignment = left
   backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
   backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
-  nine_slice_custom_background = true
-  nine_slice_border_x = 3
-  nine_slice_border_y = 4
-  label = {"placeholder":"local","values":{"key":"controlify.gui.button"}}
-  label_base_color = #FFFFFFFF
-  [executable_action_instance:11][action_type:opengui] = dev.isxander.controlify.gui.screen.ControlifySettingsScreen
+  [executable_action_instance:20][action_type:mimicbutton] = options_screen:fancymenu_options_options.controls
 }
 
 element {
-  instance_identifier = 8
+  instance_identifier = 21
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 15
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 30
+  y = 32
+  label = {"placeholder":"local","values":{"key":"controlify.gui.button"}}
+  label_base_color = #FFFFFFFF
+  label_alignment = left
+  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
+  [executable_action_instance:22][action_type:opengui] = dev.isxander.controlify.impl.gui.screen.ControlifySettingsScreen
+}
+
+element {
+  instance_identifier = 23
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 21
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 16
+  x = 4
+  y = 40
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.world"}}
+  source_mode = direct
+  markdown_style_text_color = #d0d1d4
+  background = false
+  enable_scrolling = false
+}
+
+element {
+  instance_identifier = 24
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 23
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 2
+  x = -4
+  y = 15
+  source = [source:location]fancymenu:textures/widget/bar.png
+}
+
+element {
+  instance_identifier = 25
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 24
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 30
+  y = 2
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.multiplayer"}}
+  label_base_color = #FFFFFFFF
+  label_alignment = left
+  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
+  background_texture_inactive = [source:location]fancymenu:textures/widget/options_button.png
+  widget_active_state_requirement_container_identifier = 26
+  [loading_requirement_container_meta:26] = [groups:][instances:27;]
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:27] = 
+  element_loading_requirement_container_identifier = 28
+  [loading_requirement_container_meta:28] = [groups:][instances:]
+  [executable_action_instance:26][action_type:opengui] = share_to_lan_screen
+}
+
+element {
+  instance_identifier = 29
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 25
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 16
+  x = 4
+  y = 40
+  source = {"placeholder":"local","values":{"key":"stat.generalButton"}}
+  source_mode = direct
+  markdown_style_text_color = #d0d1d4
+  background = false
+  enable_scrolling = false
+}
+
+element {
+  instance_identifier = 30
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 29
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 2
+  x = -4
+  y = 15
+  source = [source:location]fancymenu:textures/widget/bar.png
+}
+
+element {
+  instance_identifier = 31
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 30
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 30
+  y = 2
+  source = [source:location]fancymenu:textures/widget/options_button_pressed.png
+}
+
+element {
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 31
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"31"}}
+  height = 16
+  x = 1
+  y = 8
+  source = {"placeholder":"local","values":{"key":"options.credits_and_attribution"}}
+  source_mode = direct
+  enable_scrolling = false
+  shadow = false
+}
+
+element {
+  instance_identifier = 32
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 31
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 30
+  y = 32
+  label = {"placeholder":"local","values":{"key":"options.video"}}
+  label_base_color = #FFFFFFFF
+  label_alignment = left
+  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
+  [executable_action_instance:33][action_type:mimicbutton] = options_screen:fancymenu_options_options.video
+}
+
+element {
+  instance_identifier = 34
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 32
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 30
+  y = 32
+  label = {"placeholder":"local","values":{"key":"options.sounds"}}
+  label_base_color = #FFFFFFFF
+  label_alignment = left
+  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
+  [executable_action_instance:35][action_type:mimicbutton] = options_screen:fancymenu_options_options.sounds
+}
+
+element {
+  instance_identifier = 36
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 34
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 30
+  y = 32
+  label = {"placeholder":"local","values":{"key":"options.skinCustomisation"}}
+  label_base_color = #FFFFFFFF
+  label_alignment = left
+  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
+  [executable_action_instance:37][action_type:opengui] = skin_customization_screen
+}
+
+element {
+  instance_identifier = 38
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 36
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 30
+  y = 32
+  label = {"placeholder":"local","values":{"key":"options.resourcepack"}}
+  label_base_color = #FFFFFFFF
+  label_alignment = left
+  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
+  [executable_action_instance:39][action_type:mimicbutton] = options_screen:fancymenu_options_options.resourcepack
+}
+
+element {
+  instance_identifier = 40
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 38
+  parent_container = 16
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"16"}}
+  height = 30
+  y = 32
+  label = {"placeholder":"local","values":{"key":"options.language"}}
+  label_base_color = #FFFFFFFF
+  label_alignment = left
+  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
+  [executable_action_instance:41][action_type:mimicbutton] = options_screen:fancymenu_options_options.language
+}
+
+element {
+  instance_identifier = 42
+  element_type = scroll_area
+  anchor_point = top-left
+  advanced_width = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"} - 203","decimal":"true"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"} - 24","decimal":"true"}}
+  x = 191
+  y = 25
+  scroll_bar_thickness = 10
+  content_height = 665
+  vertical_grabber_texture_normal = [source:location]minecraft:textures/gui/sprites/widget/slider_handle.png
+  vertical_grabber_texture_hover = [source:location]minecraft:textures/gui/sprites/widget/slider_handle_highlighted.png
+  vertical_scroll_bar_background_texture = [source:location]minecraft:textures/gui/sprites/widget/scroller_background.png
+  reset_scroll_on_open = false
+}
+
+element {
+  instance_identifier = 43
   element_type = text_v2
   anchor_point = top-left
-  width = 110
-  height = 15
-  x = 113
-  y = 34
-  source = {"placeholder":"local","values":{"key":"stat.generalButton"}}
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 16
+  x = 8
+  y = 10
+  source = **{"placeholder":"local","values":{"key":"bedrockreloaded.general"}}**
   source_mode = direct
   shadow = false
   enable_scrolling = false
-  base_color = #d0d1d4
 }
 
 element {
-  instance_identifier = 16
-  element_type = image
+  instance_identifier = 44
+  element_type = text_v2
   anchor_point = element
-  anchor_point_element = 8
-  advanced_width = {"placeholder":"elementwidth","values":{"id":"8"}}
+  anchor_point_element = 43
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 28
+  y = 14
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.general.description"}}
+  source_mode = direct
+  shadow = false
+  markdown_style_text_color = #D0D1D4
+}
+
+element {
+  instance_identifier = 45
+  element_type = shape
+  anchor_point = element
+  anchor_point_element = 44
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
   height = 2
-  x = -1
-  y = 15
-  source = [source:location]fancymenu:textures/widget/bar.png
-}
-
-vanilla_button {
-  instance_identifier = 504187
-  anchor_point = element
-  anchor_point_element = 16
-  width = 110
-  height = 30
-  y = 2
-  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
-  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
-  nine_slice_custom_background = true
-  nine_slice_border_x = 3
-  nine_slice_border_y = 4
-  label_base_color = #FFFFFFFF
-}
-
-vanilla_button {
-  instance_identifier = 346115
-  anchor_point = element
-  anchor_point_element = 504187
-  width = 110
-  height = 30
-  y = 30
-  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
-  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
-  nine_slice_custom_background = true
-  nine_slice_border_x = 3
-  nine_slice_border_y = 4
-  label_base_color = #FFFFFFFF
-}
-
-vanilla_button {
-  instance_identifier = fancymenu_options_options.sounds
-  anchor_point = element
-  anchor_point_element = 346115
-  width = 110
-  height = 30
-  y = 30
-  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
-  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
-  nine_slice_custom_background = true
-  nine_slice_border_x = 3
-  nine_slice_border_y = 4
-  label_base_color = #FFFFFFFF
+  x = -8
+  y = 28
+  color = #5A5B5C
 }
 
 element {
-  instance_identifier = 17
-  element_type = custom_button
+  instance_identifier = 46
+  element_type = text_v2
   anchor_point = element
-  anchor_point_element = fancymenu_options_options.sounds
-  width = 110
-  height = 30
-  y = 30
-  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
-  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
-  nine_slice_custom_background = true
-  nine_slice_border_x = 3
-  nine_slice_border_y = 4
-  label = {"placeholder":"local","values":{"key":"options.skinCustomisation"}}
-  label_base_color = #FFFFFFFF
-  [executable_action_instance:15][action_type:opengui] = skin_customization_screen
+  anchor_point_element = 45
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 16
+  x = 8
+  y = 6
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.fov"}}
+  source_mode = direct
+  shadow = false
+  enable_scrolling = false
 }
 
-vanilla_button {
-  instance_identifier = 346163
+element {
+  element_type = text_v2
   anchor_point = element
-  anchor_point_element = 17
-  width = 110
-  height = 30
-  y = 30
-  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
-  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
-  nine_slice_custom_background = true
-  nine_slice_border_x = 3
-  nine_slice_border_y = 4
-  label_base_color = #FFFFFFFF
+  anchor_point_element = 46
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 16
+  x = -11
+  source = |||%n%{"placeholder":"calc","values":{"decimal":"false","expression":"({"placeholder":"minecraft_option_value","values":{"name":"fov"}} + 1) * 40 + 30"}}°%n%|||
+  source_mode = direct
+  shadow = false
+  enable_scrolling = false
 }
 
-vanilla_button {
-  instance_identifier = 346139
+element {
+  instance_identifier = 47
+  element_type = text_v2
   anchor_point = element
-  anchor_point_element = 346163
-  width = 110
-  height = 30
-  y = 30
-  backgroundnormal = [source:location]fancymenu:textures/widget/options_button.png
-  backgroundhovered = [source:location]fancymenu:textures/widget/options_button_highlighted.png
-  nine_slice_custom_background = true
-  nine_slice_border_x = 3
-  nine_slice_border_y = 4
-  label_base_color = #FFFFFFFF
+  anchor_point_element = 46
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 28
+  y = 14
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.fov.description"}}
+  source_mode = direct
+  shadow = false
+  markdown_style_text_color = #D0D1D4
 }
 
 element {
   instance_identifier = 13
   element_type = slider_v2
-  anchor_point = top-left
-  width = 150
+  anchor_point = element
+  anchor_point_element = 47
+  parent_container = 42
+  advanced_width = {"placeholder":"calc","values":{"expression":"{"placeholder":"elementwidth","values":{"id":"42"}} - 18","decimal":"true"}}
   height = 20
-  x = 233
-  y = 31
+  x = 3
+  y = 16
   slider_type = decimal_range
   pre_selected_value = {"placeholder":"minecraft_option_value","values":{"name":"fov"}}
-  slider_label = {"placeholder":"local","values":{"key":"options.fov"}}: {"placeholder":"calc","values":{"decimal":"false","expression":"({"placeholder":"minecraft_option_value","values":{"name":"fov"}} + 1) * 40 + 30"}}°
   min_range_value = -1.0
   max_range_value = 1.0
   slider_element_executable_block_identifier = 9
@@ -310,18 +510,397 @@ element {
   [executable_block:9][type:generic] = [executables:10;]
 }
 
+element {
+  instance_identifier = 48
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 13
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 2
+  x = -11
+  y = 26
+  source = [source:location]fancymenu:textures/widget/splitter.png
+}
+
+element {
+  instance_identifier = 49
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 48
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 16
+  x = 8
+  y = 10
+  source = **{"placeholder":"local","values":{"key":"bedrockreloaded.misc"}}**
+  source_mode = direct
+  shadow = false
+  enable_scrolling = false
+}
+
+element {
+  instance_identifier = 50
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 49
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 28
+  y = 14
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.misc.description"}}
+  source_mode = direct
+  shadow = false
+  markdown_style_text_color = #D0D1D4
+}
+
+element {
+  instance_identifier = 51
+  element_type = shape
+  anchor_point = element
+  anchor_point_element = 50
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 2
+  x = -8
+  y = 30
+  color = #5A5B5C
+}
+
+element {
+  instance_identifier = 52
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 51
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 16
+  x = 8
+  y = 6
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.help"}}
+  source_mode = direct
+  shadow = false
+  enable_scrolling = false
+}
+
+element {
+  instance_identifier = 53
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 52
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 28
+  y = 14
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.help.description"}}
+  source_mode = direct
+  shadow = false
+  markdown_style_text_color = #D0D1D4
+}
+
+element {
+  instance_identifier = 54
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 53
+  parent_container = 42
+  advanced_width = {"placeholder":"calc","values":{"expression":"{"placeholder":"elementwidth","values":{"id":"42"}} - 18","decimal":"true"}}
+  height = 30
+  x = 3
+  y = 32
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.open"}}
+  [executable_action_instance:33][action_type:openlink] = https://seriousfreezing.gitbook.io/bedrock-reloaded
+}
+
+element {
+  instance_identifier = 55
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 54
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 2
+  x = -11
+  y = 41
+  source = [source:location]fancymenu:textures/widget/splitter.png
+}
+
+element {
+  instance_identifier = 56
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 55
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 16
+  x = 8
+  y = 6
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.credits"}}
+  source_mode = direct
+  shadow = false
+  enable_scrolling = false
+}
+
+element {
+  instance_identifier = 57
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 56
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 28
+  y = 14
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.credits.description"}}
+  source_mode = direct
+  shadow = false
+  markdown_style_text_color = #D0D1D4
+}
+
+element {
+  instance_identifier = 58
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 57
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 26
+  x = -4
+  y = 20
+  source = ^^^%n%{"placeholder":"randomtext","values":{"path":"config/fancymenu/assets/texts/appreciation.txt","interval":"5"}}%n%^^^
+  source_mode = direct
+  shadow = false
+  scale = 2.0
+  base_color = #FFFF55
+}
+
+element {
+  instance_identifier = 59
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 58
+  parent_container = 42
+  advanced_width = {"placeholder":"calc","values":{"expression":"{"placeholder":"elementwidth","values":{"id":"42"}} - 18","decimal":"true"}}
+  height = 30
+  x = 7
+  y = 29
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.general_license"}}
+  [executable_action_instance:60][action_type:openlink] = https://www.gnu.org/licenses/gpl-3.0.html.en#license-text
+}
+
+element {
+  instance_identifier = 61
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 59
+  parent_container = 42
+  advanced_width = {"placeholder":"calc","values":{"expression":"{"placeholder":"elementwidth","values":{"id":"42"}} - 18","decimal":"true"}}
+  height = 30
+  y = 41
+  label = {"placeholder":"local","values":{"key":"credits_and_attribution.button.credits"}}
+  [executable_action_instance:62][action_type:mimicbutton] = credits_and_attribution_screen:39563
+}
+
+element {
+  instance_identifier = 63
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 61
+  parent_container = 42
+  advanced_width = {"placeholder":"calc","values":{"expression":"{"placeholder":"elementwidth","values":{"id":"42"}} - 18","decimal":"true"}}
+  height = 30
+  y = 41
+  label = {"placeholder":"local","values":{"key":"credits_and_attribution.button.licenses"}}
+  [executable_action_instance:33][action_type:openlink] = https://aka.ms/MinecraftJavaLicenses
+}
+
+element {
+  instance_identifier = 64
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 63
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 2
+  x = -11
+  y = 41
+  source = [source:location]fancymenu:textures/widget/splitter.png
+}
+
+element {
+  instance_identifier = 65
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 64
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 16
+  x = 8
+  y = 6
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.attribution"}}
+  source_mode = direct
+  shadow = false
+  enable_scrolling = false
+}
+
+element {
+  instance_identifier = 66
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 65
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 28
+  y = 14
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.attribution.description"}}
+  source_mode = direct
+  shadow = false
+  markdown_style_text_color = #D0D1D4
+}
+
+element {
+  instance_identifier = 67
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 66
+  parent_container = 42
+  advanced_width = {"placeholder":"calc","values":{"expression":"{"placeholder":"elementwidth","values":{"id":"42"}} - 18","decimal":"true"}}
+  height = 30
+  x = 3
+  y = 16
+  label = {"placeholder":"local","values":{"key":"credits_and_attribution.button.attribution"}}
+  [executable_action_instance:68][action_type:openlink] = https://aka.ms/MinecraftJavaAttribution
+}
+
+element {
+  instance_identifier = 69
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 67
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 2
+  x = -11
+  y = 41
+  source = [source:location]fancymenu:textures/widget/splitter.png
+}
+
+element {
+  instance_identifier = 70
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 69
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 16
+  x = 8
+  y = 6
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.font"}}
+  source_mode = direct
+  shadow = false
+  enable_scrolling = false
+}
+
+element {
+  instance_identifier = 71
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 70
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 28
+  y = 14
+  source = {"placeholder":"local","values":{"key":"bedrockreloaded.font.description"}}
+  source_mode = direct
+  shadow = false
+  markdown_style_text_color = #D0D1D4
+}
+
+element {
+  instance_identifier = 72
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 71
+  parent_container = 42
+  advanced_width = {"placeholder":"calc","values":{"expression":"{"placeholder":"elementwidth","values":{"id":"42"}} - 18","decimal":"true"}}
+  height = 30
+  x = 3
+  y = 16
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.open"}}
+  [executable_action_instance:73][action_type:openlink] = https://github.com/seriousfreezing/bedrock-reloaded/tree/latest/projects
+}
+
+element {
+  instance_identifier = 74
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 72
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 2
+  x = -11
+  y = 41
+  source = [source:location]fancymenu:textures/widget/splitter.png
+}
+
+element {
+  instance_identifier = 75
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 74
+  parent_container = 42
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"42"}}
+  height = 46
+  x = 8
+  y = 6
+  source = {"placeholder":"local","values":{"key":"selectWorld.version"}} v{"placeholder":"mcversion"}.0%n%{"placeholder":"local","values":{"key":"selectWorld.version"}} {"placeholder":"getvariable","values":{"name":"modpack_ver"}}%n%Branch: latest%n%{"placeholder":"loadername"}: {"placeholder":"loaderver"}
+  source_mode = direct
+  shadow = false
+  enable_scrolling = false
+  markdown_style_text_color = #D0D1D4
+}
+
 vanilla_button {
-  instance_identifier = fancymenu_options_options.online
+  instance_identifier = 504187
   is_hidden = true
 }
 
 vanilla_button {
-  instance_identifier = fancymenu_options_options.title
+  instance_identifier = 504163
   is_hidden = true
 }
 
 vanilla_button {
   instance_identifier = 504139
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = 504115
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = 400974
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = 346187
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = 346163
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = 346139
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = 346115
   is_hidden = true
 }
 
@@ -336,11 +915,16 @@ vanilla_button {
 }
 
 vanilla_button {
-  instance_identifier = 400974
+  instance_identifier = fancymenu_options_options.online
   is_hidden = true
 }
 
 vanilla_button {
-  instance_identifier = 346187
+  instance_identifier = fancymenu_options_options.sounds
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = fancymenu_options_options.title
   is_hidden = true
 }

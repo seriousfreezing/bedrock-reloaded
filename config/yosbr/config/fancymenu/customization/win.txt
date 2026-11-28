@@ -1,0 +1,29 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = win_screen
+  last_edited_time = 0
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+menu_background {
+  background_type = image
+  show_background = true
+  image_path = [source:location]fancymenu:textures/dirt.png
+  repeat_texture = true
+}
+
+element {
+  element_type = custom_button
+  anchor_point = bottom-right
+  width = 65
+  height = 25
+  x = -75
+  y = -30
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.skip"}}
+  [executable_action_instance:0][action_type:opengui] = options_screen
+}

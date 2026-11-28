@@ -16,5 +16,11 @@ listener_instance {
   [loading_requirement_container_meta:8] = [groups:][instances:9;]
   [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][req_id:9] = ["mode":"equals","text":"{"placeholder":"screenid"}","compare_with":"options_screen"]$
   [if_executable_block_collapsed:7] = false
-  [executable_block:1][type:generic] = [executables:3;7;]
+  [executable_action_instance:11][action_type:opengui] = options_screen
+  [executable_block:12][type:if] = [executables:11;]
+  [if_executable_block_body:12] = 13
+  [loading_requirement_container_meta:13] = [groups:][instances:14;]
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][req_id:14] = ["mode":"equals","text":"$$screen_identifier","compare_with":"credits_and_attribution_screen"]$
+  [if_executable_block_collapsed:12] = false
+  [executable_block:1][type:generic] = [executables:3;7;12;]
 }

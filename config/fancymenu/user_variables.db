@@ -8,6 +8,6 @@ variable {
 
 variable {
   name = modpack_ver
-  value = 44.0+beta
+  value = 45.0
   reset_on_launch = false
 }

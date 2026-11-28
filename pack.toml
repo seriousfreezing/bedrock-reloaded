@@ -1,17 +1,17 @@
 name = "bedrock-reloaded"
 author = "SeriousFreezing"
-version = "44.0+beta"
+version = "45.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "79303c72cdce4b9327e8d7755e39810b0048319c873885cce372c765ee4a20f2"
+hash = "b415f954115763089f60c9ac2f1f99da6f8eae2179cbbcc36460316870459fa8"
 
 [versions]
 fabric = "0.20.1"
 minecraft = "26.3"
 
 [options]
-acceptable-game-versions = ["1.21.7", "26.1", "26.2"]
+acceptable-game-versions = ["1.21.7", "26.2"]
 datapack-folder = "resources/datapack/optional"

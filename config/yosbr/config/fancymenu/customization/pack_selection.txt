@@ -127,6 +127,11 @@ vanilla_button {
 }
 
 vanilla_button {
+  instance_identifier = 318974
+  is_hidden = true
+}
+
+vanilla_button {
   instance_identifier = 69510
   is_hidden = true
 }

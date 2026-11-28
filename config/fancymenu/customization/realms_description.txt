@@ -52,9 +52,9 @@ vanilla_button {
   instance_identifier = 34612
   anchor_point = bottom-centered
   width = 130
-  height = 30
+  height = 25
   x = -166
-  y = -32
+  y = -28
   backgroundnormal = [source:location]fancymenu:textures/widget/gray_button.png
   backgroundhovered = [source:location]fancymenu:textures/widget/gray_button_highlighted.png
   nine_slice_custom_background = true
@@ -68,7 +68,7 @@ vanilla_button {
   anchor_point = element
   anchor_point_element = 34612
   width = 130
-  height = 30
+  height = 25
   x = 134
   label_base_color = #FFFFFFFF
 }
@@ -78,7 +78,7 @@ vanilla_button {
   anchor_point = element
   anchor_point_element = 346974
   width = 30
-  height = 30
+  height = 25
   x = 134
 }
 
@@ -87,7 +87,7 @@ vanilla_button {
   anchor_point = element
   anchor_point_element = 61012
   width = 30
-  height = 30
+  height = 25
   x = 34
 }
 

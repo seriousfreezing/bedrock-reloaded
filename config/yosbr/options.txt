@@ -7,13 +7,14 @@ exclusiveFullscreen:false
 maxFps:260
 cloudRange:96
 simulationDistance:8
-resourcePacks:["srl_cm/Bedrocking.zip","file/bedrock-flavor-13.0.0.zip","file/SodiumTranslations.zip"]
+resourcePacks:["srl_cm/Bedrocking.zip","file/bedrock-flavor-14.0.0.zip","file/SodiumTranslations.zip"]
 chatOpacity:0.7
 textBackgroundOpacity:0.60
 showAutosaveIndicator:false
 telemetryOptInExtra:false
 onboardAccessibility:false
 menuBackgroundBlurriness:0
+joinedFirstServer:true
 key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.unknown

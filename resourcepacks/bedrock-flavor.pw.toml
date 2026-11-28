@@ -1,13 +1,13 @@
 name = "Bedrock Flavor"
-filename = "bedrock-flavor-13.0.0.zip"
+filename = "bedrock-flavor-14.0.0.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/fSMYD0L5/versions/S6RuJfWg/bedrock-flavor-13.0.0.zip"
+url = "https://cdn.modrinth.com/data/fSMYD0L5/versions/zIkxLEoK/bedrock-flavor-14.0.0.zip"
 hash-format = "sha512"
-hash = "df26d7b155d674f9fdbe6164c7a0e4aedd122a0055b69a35a0376123911cd752592b585d192ab08276280ba3322acf491f5a875774ab1eb39beafc526c791f63"
+hash = "70b71df9a660b1d4d17eb99f1bd3042ebccf9971d7697f45bd1423f1b935419d27803b43f221d75527b6f6ebffe6df95a1b3163275cdaa2a7f56b0a332baaa4c"
 
 [update]
 [update.modrinth]
 mod-id = "fSMYD0L5"
-version = "S6RuJfWg"
+version = "zIkxLEoK"

@@ -1,0 +1,13 @@
+name = "Block Dithering"
+filename = "block-dithering-1.0.7+26.3+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/aE7oNCE5/versions/9WOFHkQV/block-dithering-1.0.7%2B26.3%2Bfabric.jar"
+hash-format = "sha512"
+hash = "2a07328ae6122743ef812ee37e274b420ffea2b129b5b7c36bd627e121b052e84876627293dc1f032848f29d385a680c158d87c0f7b56ec635e35c1c1c79db38"
+
+[update]
+[update.modrinth]
+mod-id = "aE7oNCE5"
+version = "9WOFHkQV"

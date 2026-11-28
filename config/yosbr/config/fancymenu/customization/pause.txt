@@ -199,16 +199,6 @@ vanilla_button {
 }
 
 vanilla_button {
-  instance_identifier = 504330
-  anchor_point = bottom-right
-  width = 80
-  height = 23
-  x = -125
-  y = -40
-  label = {"placeholder":"local","values":{"key":"menu.multiplayerOptions.button"}}
-}
-
-vanilla_button {
   instance_identifier = pause_advancements_button
   is_hidden = true
 }
@@ -230,6 +220,11 @@ vanilla_button {
 
 vanilla_button {
   instance_identifier = pause_stats_button
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = pause_world_options_button
   is_hidden = true
 }
 

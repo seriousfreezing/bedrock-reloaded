@@ -91,9 +91,9 @@ element {
   element_type = image
   anchor_point = element
   anchor_point_element = 0
-  width = 23
-  height = 16
-  x = 135
+  width = 61
+  height = 12
+  x = 92
   source = [source:location]fancymenu:textures/icon/flag.png
 }
 
@@ -151,39 +151,36 @@ vanilla_button {
 }
 
 element {
-  element_type = shape
-  anchor_point = element
-  anchor_point_element = 938990
-  x = -39
-  y = -2
-  color = #00000090
+  element_type = text_v2
+  anchor_point = bottom-left
+  width = 66
+  height = 14
+  x = -1
+  y = -14
+  source = ©Mojang AB
+  source_mode = direct
+  enable_scrolling = false
+  background = true
+  background_padding = 0
+  background_texture = [source:location]fancymenu:textures/widget/black.png
+}
+
+element {
+  element_type = text_v2
+  anchor_point = bottom-right
+  x = -38
+  y = -13
+  source = v{"placeholder":"mcversion"}.0
+  source_mode = direct
+  enable_scrolling = false
+  background = true
+  background_padding = 0
+  background_texture = [source:location]fancymenu:textures/widget/black.png
 }
 
 vanilla_button {
   instance_identifier = 938990
-  anchor_point = bottom-left
-  x = 1
-  y = -10
-}
-
-element {
-  element_type = shape
-  anchor_point = element
-  anchor_point_element = 8
-  x = 2
-  y = 1
-  color = #00000090
-}
-
-element {
-  instance_identifier = 8
-  element_type = text_v2
-  anchor_point = bottom-right
-  x = -31
-  y = -13
-  source = v{"placeholder":"mcversion"}
-  source_mode = direct
-  enable_scrolling = false
+  is_hidden = true
 }
 
 vanilla_button {

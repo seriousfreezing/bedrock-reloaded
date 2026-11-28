@@ -63,9 +63,6 @@ dev.isxander.yacl3.gui.YACLScreen {
 net.minecraft.client.gui.screens.inventory.SmithingScreen {
 }
 
-com.mojang.realmsclient.RealmsMainScreen {
-}
-
 net.minecraft.client.gui.screens.worldselection.SelectWorldScreen {
 }
 
@@ -79,9 +76,6 @@ com.mojang.realmsclient.gui.screens.RealmsPendingInvitesScreen {
 }
 
 net.minecraft.client.gui.screens.social.SocialInteractionsScreen {
-}
-
-net.minecraft.client.gui.screens.CreditsAndAttributionScreen {
 }
 
 net.minecraft.client.gui.screens.options.LanguageSelectScreen {
@@ -232,5 +226,11 @@ org.minepedia.screen.MinepediaIndexScreen {
 }
 
 org.minepedia.screen.MinepediaEncyclopediaScreen {
+}
+
+com.mojang.realmsclient.RealmsMainScreen {
+}
+
+net.minecraft.client.gui.screens.WinScreen {
 }
 
