@@ -1,6 +1,9 @@
 {
     "pack": {
-        "description": "§7Replaces the Minecraft font with Noto Sans",
+        "description": {
+            "translate": "bedrockreloaded.noto_sans.description",
+            "fallback": "§7Replaces the Minecraft font with Noto Sans"
+        },
         "pack_format": 26,
         "supported_formats": {
             "min_inclusive": 26,
