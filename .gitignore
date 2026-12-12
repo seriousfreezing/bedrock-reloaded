@@ -1,8 +1,8 @@
+.DS_Store
+build/
+desktop.ini
 *.db
 *.exe
-*.ini
 *.jar
 *.mrpack
 *.py
-.DS_Store
-build/
