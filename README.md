@@ -1,4 +1,4 @@
-![banner](https://cdn.modrinth.com/data/cached_images/744e95deb611f7cad9aa5851cd22c30b5f2191e0_0.webp)
+![banner](https://cdn.modrinth.com/data/cached_images/0974c55295b36e4c3bf84ab1985e29a8ff9ef85b.png)
 
 <p align="center">
   <a href="https://modrinth.com/modpack/bedrock-reloaded"><img src="https://cdn.modrinth.com/data/cached_images/84d9959bfada4e1da6153e6d0376ca5bf71c1b8f.png" alt="modrinth"></a>
