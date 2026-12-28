@@ -1,0 +1,68 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = io.github.brandonitaly.bedrockskins.gui.screen.SkinSelectionScreen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 0
+}
+
+vanilla_button {
+  instance_identifier = 346972
+  anchor_point = bottom-centered
+  width = 120
+  height = 30
+  x = -130
+  y = -32
+}
+
+element {
+  instance_identifier = 10
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 346972
+  width = 120
+  height = 30
+  x = 140
+  label = {"placeholder":"local","values":{"key":"gui.done"}}
+  element_loading_requirement_container_identifier = 2
+  [loading_requirement_container_meta:2] = [groups:][instances:]
+  button_element_executable_block_identifier = 3
+  [executable_block:3][type:generic] = [executables:4;]
+  [executable_block:4][type:if] = [executables:7;][appended:8]
+  [if_executable_block_body:4] = 5
+  [loading_requirement_container_meta:5] = [groups:][instances:6;]
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:6] =
+  [if_executable_block_collapsed:4] = false
+  [executable_action_instance:7][action_type:opengui] = pause_screen
+  [executable_block:8][type:else] = [executables:9;]
+  [executable_action_instance:9][action_type:opengui] = title_screen
+}
+
+element {
+  instance_identifier = 0
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 10
+  width = 20
+  height = 20
+  x = 130
+  y = 5
+  description = {"placeholder":"local","values":{"key":"bedrockreloaded.skin.description"}}
+  [executable_action_instance:0][action_type:opengui] = skin_customization_screen
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 0
+  width = 12
+  height = 11
+  x = 4
+  y = 4
+  source = [source:location]fancymenu:textures/icons/layers.png
+}
+
+vanilla_button {
+  instance_identifier = 504972
+  is_hidden = true
+}

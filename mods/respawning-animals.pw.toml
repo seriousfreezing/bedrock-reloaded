@@ -1,13 +1,13 @@
 name = "Respawning Animals"
-filename = "respawninganimals-v26.3.0-mc26.3.x+fabric.jar"
+filename = "respawninganimals-v26.4.1-mc26.4.x+fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/WnwcSeWc/versions/IwgPloQF/respawninganimals-v26.3.0-mc26.3.x%2Bfabric.jar"
+url = "https://cdn.modrinth.com/data/WnwcSeWc/versions/5p0gwPF5/respawninganimals-v26.4.1-mc26.4.x%2Bfabric.jar"
 hash-format = "sha512"
-hash = "6c55d1d34c44dde0844925b402353425a91afb0a1c638eb243a463afe13522ffa47a035ad206cd7421a59d358eddaad159ae1b4030147812b4c9d2e7ea91d7b7"
+hash = "e2ef6c5140a842790f2586835d1afceb7c86177c76d90f27b434829095c035919b6439f612f5fe491c79404a41e42376d03775f213518c02e93ae390296a0d45"
 
 [update]
 [update.modrinth]
 mod-id = "WnwcSeWc"
-version = "IwgPloQF"
+version = "5p0gwPF5"

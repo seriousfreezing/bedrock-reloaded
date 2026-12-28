@@ -1,13 +1,13 @@
 name = "Konkrete"
-filename = "konkrete_fabric_1.11.1_MC_26.3.jar"
+filename = "konkrete_fabric_1.11.2_MC_26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/J81TRJWm/versions/pQLA2B54/konkrete_fabric_1.11.1_MC_26.3.jar"
+url = "https://cdn.modrinth.com/data/J81TRJWm/versions/2KT0NPL6/konkrete_fabric_1.11.2_MC_26.4.jar"
 hash-format = "sha512"
-hash = "ef6b12dbf3f616ba4089e706f27d76c543987f4a20509bf3def711ddb9279b94170c67228b9e44a2e2c189a80a7c9a5cd4c7e079281b7ac1cb0ec7d9c46b9aa8"
+hash = "c5575aebdc259fcbb2bb7d85665527cbbce6e3d62b2249bdf4adecb9290ba2656ca978be85364883b159fa78a646e22227702bf0c47b68cb79b3bf5ebf976a53"
 
 [update]
 [update.modrinth]
 mod-id = "J81TRJWm"
-version = "pQLA2B54"
+version = "2KT0NPL6"

@@ -1,7 +1,25 @@
 type = custom_gui_screens
 
 custom_gui {
-  identifier = bedrockreloaded.social
+  identifier = bedrockreloaded.commands
+  transparent_world_background_overlay = false
+  pause_game = false
+  popup_mode = true
+  popup_mode_background_overlay = false
+}
+
+custom_gui {
+  identifier = bedrockreloaded.commands.time
+  transparent_world_background_overlay = false
+  pause_game = false
+  popup_mode = true
+  popup_mode_background_overlay = false
+}
+
+custom_gui {
+  identifier = bedrockreloaded.commands.weather
+  transparent_world_background_overlay = false
+  pause_game = false
   popup_mode = true
   popup_mode_background_overlay = false
 }

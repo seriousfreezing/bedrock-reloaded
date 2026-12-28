@@ -69,9 +69,6 @@ net.minecraft.client.gui.screens.worldselection.SelectWorldScreen {
 dev.terminalmc.commandkeys.gui.screen.MainOptionScreen {
 }
 
-dev.gdlev.better_screenshots.client.ScreenshotGalleryScreen {
-}
-
 com.mojang.realmsclient.gui.screens.RealmsPendingInvitesScreen {
 }
 
@@ -132,9 +129,6 @@ net.minecraft.client.gui.screens.worldselection.EditWorldScreen {
 net.minecraft.client.gui.screens.BackupConfirmScreen {
 }
 
-net.minecraft.client.gui.screens.options.FontOptionsScreen {
-}
-
 net.minecraft.client.gui.screens.inventory.GrindstoneScreen {
 }
 
@@ -192,9 +186,6 @@ net.minecraft.client.gui.screens.options.ChatOptionsScreen {
 net.minecraft.client.gui.screens.options.SkinCustomizationScreen {
 }
 
-net.minecraft.client.gui.screens.TitleScreen {
-}
-
 net.minecraft.client.gui.screens.options.OptionsScreen {
 }
 
@@ -213,24 +204,39 @@ dev.jfronny.libjf.config.impl.ui.tiny.presets.PresetsScreen {
 com.mojang.realmsclient.gui.screens.RealmsJoinRealmWithCodeScreen {
 }
 
-com.mojang.realmsclient.gui.screens.RealmsPdpScreen {
-}
-
 net.minecraft.client.gui.screens.LevelLoadingScreen {
 }
 
 codes.atomys.advr.screens.AdvancementReloadedScreen {
 }
 
-org.minepedia.screen.MinepediaIndexScreen {
+net.minecraft.client.gui.screens.WinScreen {
 }
 
-org.minepedia.screen.MinepediaEncyclopediaScreen {
+dev.gdlev.lib.impl.mc.McScreenBridge {
+}
+
+net.minecraft.client.gui.screens.TitleScreen {
+}
+
+dev.gdlev.lib.impl.mc.screen.dev_gdlev_better_screenshots_ui_ScreenshotGalleryScreen {
+}
+
+net.minecraft.client.gui.screens.friends.FriendsOverlayScreen {
+}
+
+net.minecraft.client.gui.screens.debug.DebugOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.ChatScreen {
+}
+
+io.github.brandonitaly.bedrockskins.gui.screen.SkinSelectionScreen {
+}
+
+com.mojang.realmsclient.gui.screens.RealmsPdpScreen {
 }
 
 com.mojang.realmsclient.RealmsMainScreen {
-}
-
-net.minecraft.client.gui.screens.WinScreen {
 }
 

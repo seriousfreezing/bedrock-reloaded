@@ -3,11 +3,11 @@ filename = "Noto Sans.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/H5OD2azK/versions/4Zrdo6dT/Noto%20Sans.zip"
+url = "https://cdn.modrinth.com/data/H5OD2azK/versions/Nu5WmrcA/Noto%20Sans.zip"
 hash-format = "sha512"
-hash = "c26e46312c1b4117d1360dc4432c0a1a031ccaae73f7336d2f21ea6d99a43658933f38d79751ad3830655d96efa7b46a342c02581799f2a44a5d26a0732cd99d"
+hash = "ef1ad517c0024dd9f1fd78ce881bd725f69697144f2e86b05e3757c9cc6601cc8f9d407eafc206c192040c0b4450a51ad9936758b9bf71d081d2e6ca1cc7c6e5"
 
 [update]
 [update.modrinth]
 mod-id = "H5OD2azK"
-version = "4Zrdo6dT"
+version = "Nu5WmrcA"

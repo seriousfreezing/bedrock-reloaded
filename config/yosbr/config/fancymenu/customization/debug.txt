@@ -1,0 +1,109 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = net.minecraft.client.gui.screens.debug.DebugOptionsScreen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 0
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  instance_identifier = 0
+  element_type = image
+  anchor_point = top-centered
+  height = 25
+  stretch_x = true
+  source = [source:location]fancymenu:textures/widget/header.png
+}
+
+element {
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 0
+  width = 20
+  height = 20
+  x = 1
+  y = 1
+  backgroundnormal = [source:location]fancymenu:textures/icons/back.png
+  backgroundhovered = [source:location]fancymenu:textures/icons/back_highlighted.png
+  [executable_action_instance:1][action_type:back_to_last_screen] =
+}
+
+element {
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 0
+  stretch_x = true
+  y = 4
+  interactable = false
+  source = ^^^%n%**{"placeholder":"local","values":{"key":"menu.options"}}**%n%^^^
+  source_mode = direct
+  case_mode = upper
+  shadow = false
+  enable_scrolling = false
+  base_color = #1E1E1F
+}
+
+vanilla_button {
+  instance_identifier = 537974
+  anchor_point = bottom-centered
+  width = 100
+  height = 25
+  x = -158
+  y = -28
+  backgroundnormal = [source:location]fancymenu:textures/widget/gray_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/gray_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+}
+
+vanilla_button {
+  instance_identifier = 289974
+  anchor_point = element
+  anchor_point_element = 537974
+  width = 100
+  height = 25
+  x = 105
+  backgroundnormal = [source:location]fancymenu:textures/widget/gray_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/gray_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+  label = {"placeholder":"local","values":{"key":"controls.resetAll"}}
+}
+
+vanilla_button {
+  instance_identifier = 651974
+  anchor_point = element
+  anchor_point_element = 289974
+  width = 100
+  height = 25
+  x = 105
+  backgroundnormal = [source:location]fancymenu:textures/widget/green_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/green_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+  label = {"placeholder":"local","values":{"key":"selectWorld.edit.save"}}
+  label_base_color = #FFFFFFFF
+}
+
+vanilla_button {
+  instance_identifier = 413974
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = 46414
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = 5428
+  is_hidden = true
+}

@@ -1,13 +1,13 @@
 name = "Bedrock Skins"
-filename = "BedrockSkins-26.3-2.2.0.jar"
+filename = "BedrockSkins-26.4-2.3.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/76lEgqhs/versions/sjXZNIyg/BedrockSkins-26.3-2.2.0.jar"
+url = "https://cdn.modrinth.com/data/76lEgqhs/versions/CSAne1ns/BedrockSkins-26.4-2.3.1.jar"
 hash-format = "sha512"
-hash = "59bc24a0e75a023a6e2fb09f1bdb04867fc61681b9d916dc4a4a432cbdd211252096bd3f1a7403c443f790d7edd10057921c735bb1f994866584266936f20322"
+hash = "f092bcb42687b6a89b1eff95939b60cf28096f61484cc052dcc0deb816e86bbfdeff13d0ff76e562874af53b11cbaf0647da8903921ad9e8956e86a7fca9bffd"
 
 [update]
 [update.modrinth]
 mod-id = "76lEgqhs"
-version = "sjXZNIyg"
+version = "CSAne1ns"

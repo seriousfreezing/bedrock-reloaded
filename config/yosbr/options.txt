@@ -1,4 +1,4 @@
-version:4903
+version:5141
 entityDistanceScaling:0.5
 fov:-0.25
 graphicsPreset:"custom"
@@ -7,7 +7,7 @@ exclusiveFullscreen:false
 maxFps:260
 cloudRange:96
 simulationDistance:8
-resourcePacks:["srl_cm/Bedrocking.zip","file/bedrock-flavor-14.0.0.zip","file/SodiumTranslations.zip"]
+resourcePacks:["vanilla","srl_cm/Bedrocking.zip","file/Bedrock Flavor.zip","file/Bedrock-Flavor.zip","file/SodiumTranslations.zip"]
 chatOpacity:0.7
 textBackgroundOpacity:0.60
 showAutosaveIndicator:false
@@ -33,11 +33,8 @@ key_key.jade.show_overlay:key.keyboard.unknown
 key_key.jade.show_recipes:key.keyboard.unknown
 key_key.jade.show_uses:key.keyboard.unknown
 key_key.jade.toggle_liquid:key.keyboard.unknown
-key_key.justcoordinates.toggle:key.keyboard.unknown
 key_key.loadToolbarActivator:key.keyboard.unknown
-key_key.minepedia.screen:key.keyboard.unknown
 key_key.playerlist:key.keyboard.unknown
-key_key.raised.options:key.keyboard.unknown
 key_key.socialInteractions:key.keyboard.unknown
 key_key.swapOffhand:key.keyboard.unknown
 key_key.toggleSpectatorShaderEffects:key.keyboard.unknown

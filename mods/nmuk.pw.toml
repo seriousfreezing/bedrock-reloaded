@@ -1,13 +1,13 @@
 name = "No More Useless Keys - NMUK"
-filename = "nmuk-1.2.5+mc26.3.jar"
+filename = "nmuk-1.2.5+mc26.4-snapshot-8.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/YCcdA1Lp/versions/Y05xiwr6/nmuk-1.2.5%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/YCcdA1Lp/versions/Bnet1xqi/nmuk-1.2.5%2Bmc26.4-snapshot-8.jar"
 hash-format = "sha512"
-hash = "8eeef0602a95291f57578bc7527384728ea2f53aaca2efb19fabd95a69633de06ea47ce8184226e666b6637474bedec71705c0c39cb1795c7479d80131486db7"
+hash = "f5026b34aea19cc35748be77d2e786759a9c3e29e6e5fb5eba737f3fdc22caf44e33b957d301b2722d23808698c4c2407d793c64933758ecbe8278bb6057ac44"
 
 [update]
 [update.modrinth]
 mod-id = "YCcdA1Lp"
-version = "Y05xiwr6"
+version = "Bnet1xqi"

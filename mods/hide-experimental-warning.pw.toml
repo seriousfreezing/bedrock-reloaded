@@ -1,13 +1,13 @@
 name = "Hide Experimental Warning"
-filename = "hideexperimentalwarning-26.3.0-1.3.jar"
+filename = "hideexperimentalwarning-26.4.1-1.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Rm4OOdHd/versions/haO6erPA/hideexperimentalwarning-26.3.0-1.3.jar"
+url = "https://cdn.modrinth.com/data/Rm4OOdHd/versions/Stqc4MBr/hideexperimentalwarning-26.4.1-1.3.jar"
 hash-format = "sha512"
-hash = "1024a9076883a4d2de7e0ebf2fcb5beddc36877f5f578ca0fa7955aa58e8f8a0647c10772d7e26b5e8e025f0d9b51caaefd40275282ea8d0779056e6db58b849"
+hash = "47f922d3192ad86780a39abf3e4a4f8a444d8a8863233ac2e1f94bbea12ff3c610e468b027cce77830fde2e13cd7b7872d8f09da74cabb03789f8ad101f4e96e"
 
 [update]
 [update.modrinth]
 mod-id = "Rm4OOdHd"
-version = "haO6erPA"
+version = "Stqc4MBr"

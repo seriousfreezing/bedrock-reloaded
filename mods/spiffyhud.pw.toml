@@ -1,0 +1,13 @@
+name = "SpiffyHUD"
+filename = "spiffyhud_fabric_3.2.1_MC_26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wtOPHICQ/versions/lasjgmOn/spiffyhud_fabric_3.2.1_MC_26.4.jar"
+hash-format = "sha512"
+hash = "410def0141ea22a731e34736a18ab961810a939ad0d8b613433e3281f7df6ba7e563cd4fab1f6cc954c7978d767c41bca053ec5fdcb4fc4251f605199d300745"
+
+[update]
+[update.modrinth]
+mod-id = "wtOPHICQ"
+version = "lasjgmOn"

@@ -1,0 +1,131 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = bedrockreloaded.commands
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = custom_button
+  anchor_point = top-left
+  width = 20
+  height = 20
+  x = 1
+  y = 1
+  backgroundnormal = [source:location]fancymenu:textures/icons/back.png
+  backgroundhovered = [source:location]fancymenu:textures/icons/back_highlighted.png
+  [executable_action_instance:9][action_type:closegui] =
+}
+
+element {
+  instance_identifier = 0
+  element_type = custom_button
+  anchor_point = bottom-right
+  width = 168
+  height = 30
+  x = -168
+  y = -185
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.world.spawn"}}  
+  label_alignment = right
+  [executable_action_instance:1][action_type:paste_to_chat] = true:/setworldspawn 
+}
+
+element {
+  instance_identifier = 2
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 0
+  width = 168
+  height = 30
+  y = 30
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.teleport"}}  
+  label_alignment = right
+  [executable_action_instance:3][action_type:paste_to_chat] = true:/tp 
+}
+
+element {
+  instance_identifier = 4
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 2
+  width = 168
+  height = 30
+  y = 30
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.time"}}  
+  label_alignment = right
+  [executable_action_instance:5][action_type:back_to_last_screen] =
+  [executable_action_instance:6][action_type:opengui] = bedrockreloaded.commands.time
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 4
+  width = 4
+  height = 8
+  x = 6
+  y = 11
+  source = [source:location]fancymenu:textures/icons/chat/back.png
+}
+
+element {
+  instance_identifier = 13
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 4
+  width = 168
+  height = 30
+  y = 30
+  label = {"placeholder":"local","values":{"key":"soundCategory.weather"}}  
+  label_alignment = right
+  [executable_action_instance:7][action_type:back_to_last_screen] =
+  [executable_action_instance:8][action_type:opengui] = bedrockreloaded.commands.weather
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 13
+  width = 4
+  height = 8
+  x = 6
+  y = 11
+  source = [source:location]fancymenu:textures/icons/chat/back.png
+}
+
+element {
+  instance_identifier = 10
+  element_type = custom_button
+  anchor_point = bottom-right
+  width = 25
+  height = 25
+  x = -25
+  y = -65
+  [executable_action_instance:11][action_type:opengui] = chat_options_screen
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 10
+  width = 14
+  height = 14
+  x = 6
+  y = 5
+  source = [source:location]fancymenu:textures/icons/chat/settings.png
+}
+
+element {
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 10
+  width = 25
+  height = 25
+  x = -25
+  label = /
+  [executable_action_instance:12][action_type:opengui] = chat_screen
+}

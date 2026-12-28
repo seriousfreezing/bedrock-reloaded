@@ -1,18 +1,23 @@
 type = fancymenu_layout
 
 layout-meta {
-  identifier = chat_options_screen
-  render_custom_elements_behind_vanilla = true
-}
-
-menu_background {
-  background_type = color_fancymenu
-  color = #313233
+  identifier = chat_screen
+  last_edited_time = 0
 }
 
 customization {
   action = backgroundoptions
   keepaspectratio = true
+}
+
+layout_action_executable_blocks {
+  open_screen_executable_block_identifier = 6
+  [executable_block:6][type:generic] = [executables:7;]
+  [executable_block:7][type:if] = [executables:8;]
+  [executable_action_instance:8][action_type:display_in_chat_client_side] = Press {"placeholder":"keybind_key","values":{"keybind":"key.chat"}} or {"placeholder":"keybind_key","values":{"keybind":"key.chat%0"}} to open chat. Press or Hold {"placeholder":"keybind_key","values":{"keybind":"key.bedrockskins.play_emote"}} to Emote
+  [if_executable_block_body:7] = 9
+  [loading_requirement_container_meta:9] = [groups:][instances:10;]
+  [loading_requirement:once_per_session][requirement_mode:if][req_id:10] = 
 }
 
 element {
@@ -24,17 +29,18 @@ element {
   source = [source:location]fancymenu:textures/widget/header.png
 }
 
-vanilla_button {
-  instance_identifier = 400974
+element {
+  element_type = custom_button
   anchor_point = element
   anchor_point_element = 0
-  width = 8
-  height = 12
-  x = 4
-  y = 6
-  backgroundnormal = [source:location]fancymenu:textures/icon/back.png
-  backgroundhovered = [source:location]fancymenu:textures/icon/back_highlight.png
-  label = 
+  width = 20
+  height = 20
+  x = 1
+  y = 1
+  backgroundnormal = [source:location]fancymenu:textures/icons/back.png
+  backgroundhovered = [source:location]fancymenu:textures/icons/back_highlighted.png
+  navigatable = false
+  [executable_action_instance:1][action_type:closegui] =
 }
 
 element {
@@ -42,17 +48,46 @@ element {
   anchor_point = element
   anchor_point_element = 0
   stretch_x = true
-  y = 3
+  y = 4
   interactable = false
-  source = ^^^%n%**{"placeholder":"local","values":{"key":"menu.options"}}**%n%^^^
+  source = ^^^%n%{"placeholder":"local","values":{"key":"bedrockreloaded.chat.title"}}%n%^^^
   source_mode = direct
   shadow = false
-  scale = 1.5
   enable_scrolling = false
-  base_color = #4c4c4c
+  base_color = #1E1E1F
 }
 
-vanilla_button {
-  instance_identifier = 48912
-  is_hidden = true
+element {
+  instance_identifier = 2
+  element_type = custom_button
+  anchor_point = bottom-right
+  width = 25
+  height = 25
+  x = -25
+  y = -65
+  navigatable = false
+  [executable_action_instance:3][action_type:opengui] = chat_options_screen
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 2
+  width = 14
+  height = 14
+  x = 6
+  y = 5
+  source = [source:location]fancymenu:textures/icons/chat/settings.png
+}
+
+element {
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 2
+  width = 25
+  height = 25
+  x = -25
+  label = /
+  navigatable = false
+  [executable_action_instance:4][action_type:opengui] = bedrockreloaded.commands
 }

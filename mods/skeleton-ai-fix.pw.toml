@@ -1,13 +1,13 @@
 name = "Skeleton AI Fix"
-filename = "skeletonaifix-v26.3.0-mc26.3.x+fabric.jar"
+filename = "skeletonaifix-v26.4.1-mc26.4.x+fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/jn24bUJo/versions/NPwALHEv/skeletonaifix-v26.3.0-mc26.3.x%2Bfabric.jar"
+url = "https://cdn.modrinth.com/data/jn24bUJo/versions/w1yVoAhk/skeletonaifix-v26.4.1-mc26.4.x%2Bfabric.jar"
 hash-format = "sha512"
-hash = "43156ea889cfd8fd707994269bfcf3dc4038d6ce57e8cc9e41482a4c45d16477f0803aeca1cbfe429cdd78080a74a9b9aa82a5499a82e148784526c7494363d6"
+hash = "b873205b75bdd8abdf56c620ef2a63bb8b76a2093df9753f91b198b53442d5937c2592a6c7230d69a38004d9b8f4689c5345e5338ed2adaa4bd6a10c0f61ec3c"
 
 [update]
 [update.modrinth]
 mod-id = "jn24bUJo"
-version = "NPwALHEv"
+version = "w1yVoAhk"

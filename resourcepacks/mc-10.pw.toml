@@ -1,13 +1,13 @@
 name = "MC-10"
-filename = "Minecraft Ten.zip"
+filename = "MC-10.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/B35zHbwU/versions/LnlgXNeA/Minecraft%20Ten.zip"
+url = "https://cdn.modrinth.com/data/B35zHbwU/versions/CgJhZokt/MC-10.zip"
 hash-format = "sha512"
-hash = "b8a1ed02f52fb9f29938fdb3174248d7e107ccebede08e13a573290ace36adeb5199f8804ce2d033d690507ba43922fa72ac82a9efe5cb456a7d5918bcef5557"
+hash = "b7e413b4529aa9e78146978b3fbffb81eeb28fcc2e498728de61698d4c4b7464d0eb9e67b43438ca59d20a9a98353d2fde6d4827b05b0e8050f2738e379232f1"
 
 [update]
 [update.modrinth]
 mod-id = "B35zHbwU"
-version = "LnlgXNeA"
+version = "CgJhZokt"

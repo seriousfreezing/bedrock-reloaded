@@ -1,0 +1,13 @@
+name = "Entity Dithering (Transparent Entities)"
+filename = "EntityDithering-1.4.0+26.4+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7kP83Tjt/versions/P4rAyWdL/EntityDithering-1.4.0%2B26.4%2Bfabric.jar"
+hash-format = "sha512"
+hash = "75b1d31d048af8a10d1963c0abcc224d19f808ca6508115cdbf540e713ddf7a1020964d7f0a8eb01ead299860b7d10c8443dc0e1846aa932fff283ccf09e88c1"
+
+[update]
+[update.modrinth]
+mod-id = "7kP83Tjt"
+version = "P4rAyWdL"

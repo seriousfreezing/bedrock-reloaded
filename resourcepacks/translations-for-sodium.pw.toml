@@ -3,11 +3,11 @@ filename = "SodiumTranslations.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/yfDziwn1/versions/icQ18kbk/SodiumTranslations.zip"
+url = "https://cdn.modrinth.com/data/yfDziwn1/versions/Lb91v9dc/SodiumTranslations.zip"
 hash-format = "sha512"
-hash = "7581176dbee2906c6a2156bb90c94e0b329121a8324159a32d44a95eca4ca3cced0c64c40b1ef82ce10966814bec3cbc9d6cfbecc539e3e9976b17fd73218699"
+hash = "3ef6363ed68cb297a811f4f936d8ba7316e34c248f40fdda208b581a76e790ca5f91abaaf21f0fb3be750f09157809bc8720b8cc3b04266e79848e22ede6c96d"
 
 [update]
 [update.modrinth]
 mod-id = "yfDziwn1"
-version = "icQ18kbk"
+version = "Lb91v9dc"

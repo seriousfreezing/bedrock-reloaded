@@ -1,13 +1,13 @@
 name = "Natural Waters"
-filename = "naturalwaters-v26.3.0-mc26.3.x+fabric.jar"
+filename = "naturalwaters-v26.4.1-mc26.4.x+fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/aYttCyCw/versions/Ez9af2GX/naturalwaters-v26.3.0-mc26.3.x%2Bfabric.jar"
+url = "https://cdn.modrinth.com/data/aYttCyCw/versions/rNiuaXfM/naturalwaters-v26.4.1-mc26.4.x%2Bfabric.jar"
 hash-format = "sha512"
-hash = "0e07dd70e13beb73ee0d0d67e25dedd0bcacc552cb6b70d91dd2f771686bf689204c6b44bcbd6233fe30ade5de882dc9dfe4c77b52810f8b2edba53391f21c90"
+hash = "cfc632dd00e05c6219ea621d67c5f4fd8064af7f22448ba61092614cda41f75321c0aa5a52100b70eb2ffc5d668b52c0257ea57e65ea40037015a9b448939b5c"
 
 [update]
 [update.modrinth]
 mod-id = "aYttCyCw"
-version = "Ez9af2GX"
+version = "rNiuaXfM"

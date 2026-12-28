@@ -1,0 +1,224 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = net.minecraft.client.gui.screens.friends.FriendsOverlayScreen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 0
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  instance_identifier = 0
+  element_type = shape
+  anchor_point = top-centered
+  width = 236
+  height = 39
+  x = -118
+  color = #1e1e1f
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:10] =
+}
+
+element {
+  element_type = shape
+  anchor_point = element
+  anchor_point_element = 0
+  width = 234
+  height = 39
+  x = 1
+  y = 1
+  color = #48494A
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:11] =
+}
+
+element {
+  instance_identifier = 0
+  element_type = shape
+  anchor_point = top-centered
+  width = 236
+  height = 20
+  x = -118
+  y = 19
+  color = #1e1e1f
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:18] =
+}
+
+element {
+  element_type = shape
+  anchor_point = element
+  anchor_point_element = 0
+  width = 234
+  height = 20
+  x = 1
+  y = 20
+  color = #48494A
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:19] =
+}
+
+element {
+  instance_identifier = 2
+  element_type = custom_button
+  anchor_point = top-centered
+  width = 78
+  height = 20
+  x = -118
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:12] =
+  backgroundnormal = [source:location]fancymenu:textures/widget/black_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/black_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+  [executable_action_instance:3][action_type:opengui] = social_interactions_screen
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 2
+  width = 8
+  height = 8
+  x = 35
+  y = 6
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:13] =
+  source = [source:location]fancymenu:textures/icons/world.png
+}
+
+element {
+  instance_identifier = 4
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 2
+  width = 80
+  height = 20
+  x = 78
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:14] =
+  source = [source:location]fancymenu:textures/widget/black_button_pressed.png
+  nine_slice_texture = true
+  nine_slice_texture_border_x = 3
+  nine_slice_texture_border_y = 3
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 4
+  width = 9
+  height = 8
+  x = 36
+  y = 6
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:15] =
+  source = [source:location]fancymenu:textures/icons/friends.png
+  image_tint = #A0A0A0
+}
+
+element {
+  instance_identifier = 6
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 4
+  width = 78
+  height = 20
+  x = 80
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:16] =
+  backgroundnormal = [source:location]fancymenu:textures/widget/black_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/black_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+  [executable_action_instance:7][action_type:opengui] = share_to_lan_screen
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 6
+  width = 11
+  height = 8
+  x = 35
+  y = 6
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:17] =
+  source = [source:location]fancymenu:textures/icons/lan.png
+}
+
+element {
+  instance_identifier = 8
+  element_type = custom_button
+  anchor_point = top-centered
+  width = 19
+  height = 19
+  x = 124
+  y = 8
+  backgroundnormal = [source:location]fancymenu:textures/widget/black_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/black_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+  button_element_executable_block_identifier = 20
+  [executable_action_instance:21][action_type:opengui] = pause_screen
+  [executable_block:22][type:if] = [executables:21;][appended:26]
+  [if_executable_block_body:22] = 23
+  [loading_requirement_container_meta:23] = [groups:][instances:24;]
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:24] = 
+  [executable_action_instance:25][action_type:back_to_last_screen] = 
+  [executable_block:26][type:else] = [executables:25;]
+  [executable_block:20][type:generic] = [executables:22;]
+  element_loading_requirement_container_identifier = 27
+  [loading_requirement_container_meta:27] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 8
+  width = 13
+  height = 13
+  x = 3
+  y = 3
+  source = [source:location]fancymenu:textures/icons/close_alt.png
+}
+
+element {
+  element_type = shape
+  anchor_point = mid-centered
+  width = 220
+  height = 33
+  x = -110
+  y = -73
+  color = #313233
+}
+
+vanilla_button {
+  instance_identifier = 58454
+  backgroundnormal = [source:location]fancymenu:textures/widget/gray_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/gray_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  instance_identifier = 39047
+  backgroundnormal = [source:location]fancymenu:textures/widget/gray_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/gray_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  instance_identifier = 39080
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = 4846
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = 4816
+  is_hidden = true
+}

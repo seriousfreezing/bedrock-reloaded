@@ -28,7 +28,7 @@ element {
   height = 9
   x = 2
   y = 4
-  backgroundnormal = [source:location]fancymenu:textures/icon/close_alt.png
-  backgroundhovered = [source:location]fancymenu:textures/icon/close_alt_highlighted.png
+  backgroundnormal = [source:location]fancymenu:textures/icons/close_alt.png
+  backgroundhovered = [source:location]fancymenu:textures/icons/close_alt_highlighted.png
   [executable_action_instance:0][action_type:closegui] = 
 }

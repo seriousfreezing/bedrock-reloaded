@@ -1,0 +1,215 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = bedrockreloaded.commands.time
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 0
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = custom_button
+  anchor_point = top-left
+  width = 20
+  height = 20
+  x = 1
+  y = 1
+  backgroundnormal = [source:location]fancymenu:textures/icons/back.png
+  backgroundhovered = [source:location]fancymenu:textures/icons/back_highlighted.png
+  [executable_action_instance:12][action_type:closegui] =
+}
+
+element {
+  instance_identifier = 17
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 0
+  width = 165
+  height = 25
+  y = -25
+  label =     {"placeholder":"local","values":{"key":"gui.back"}}
+  label_alignment = left
+  [executable_action_instance:13][action_type:back_to_last_screen] =
+  [executable_action_instance:2][action_type:opengui] = bedrockreloaded.commands
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 17
+  width = 4
+  height = 8
+  x = 6
+  y = 9
+  source = [source:location]fancymenu:textures/icons/chat/back.png
+}
+
+element {
+  instance_identifier = 0
+  element_type = scroll_area
+  anchor_point = bottom-right
+  x = -165
+  y = -140
+  width = 150
+  height = 75
+  scroll_bar_thickness = 10
+  content_height = 150
+  vertical_grabber_texture_normal = [source:location]minecraft:textures/gui/sprites/widget/slider_handle.png
+  vertical_grabber_texture_hover = [source:location]minecraft:textures/gui/sprites/widget/slider_handle_highlighted.png
+  reset_scroll_on_open = false
+}
+
+element {
+  instance_identifier = 1
+  element_type = custom_button
+  anchor_point = top-left
+  parent_container = 0
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"0"}}
+  height = 25
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.sunrise"}}  
+  label_base_color = #FFFFFFFF
+  label_alignment = right
+  backgroundnormal = [source:location]fancymenu:textures/widget/chat_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/chat_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+  [executable_action_instance:2][action_type:paste_to_chat] = true:/time set {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"world_daytime"} - ({"placeholder":"world_daytime"} % 24000) + 23000"}}
+}
+
+element {
+  instance_identifier = 3
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 1
+  parent_container = 0
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"0"}}
+  height = 25
+  y = 25
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.day"}}  
+  label_base_color = #FFFFFFFF
+  label_alignment = right
+  backgroundnormal = [source:location]fancymenu:textures/widget/chat_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/chat_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+  [executable_action_instance:4][action_type:paste_to_chat] = true:/time set {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"world_daytime"} - ({"placeholder":"world_daytime"} % 24000) + 1000"}}
+}
+
+element {
+  instance_identifier = 4
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 3
+  parent_container = 0
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"0"}}
+  height = 25
+  y = 25
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.noon"}}  
+  label_base_color = #FFFFFFFF
+  label_alignment = right
+  backgroundnormal = [source:location]fancymenu:textures/widget/chat_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/chat_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+  [executable_action_instance:5][action_type:paste_to_chat] = true:/time set {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"world_daytime"} - ({"placeholder":"world_daytime"} % 24000) + 6000"}}
+}
+
+element {
+  instance_identifier = 6
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 4
+  parent_container = 0
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"0"}}
+  height = 25
+  y = 25
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.sunset"}}  
+  label_base_color = #FFFFFFFF
+  label_alignment = right
+  backgroundnormal = [source:location]fancymenu:textures/widget/chat_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/chat_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+  [executable_action_instance:7][action_type:paste_to_chat] = true:/time set {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"world_daytime"} - ({"placeholder":"world_daytime"} % 24000) + 1000"}}
+}
+
+element {
+  instance_identifier = 8
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 6
+  parent_container = 0
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"0"}}
+  height = 25
+  y = 25
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.night"}}  
+  label_base_color = #FFFFFFFF
+  label_alignment = right
+  backgroundnormal = [source:location]fancymenu:textures/widget/chat_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/chat_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+  [executable_action_instance:9][action_type:paste_to_chat] = true:/time set {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"world_daytime"} - ({"placeholder":"world_daytime"} % 24000) + 13000"}}
+}
+
+element {
+  instance_identifier = 10
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 8
+  parent_container = 0
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"0"}}
+  height = 25
+  y = 25
+  label = {"placeholder":"local","values":{"key":"bedrockreloaded.midnight"}}  
+  label_base_color = #FFFFFFFF
+  label_alignment = right
+  backgroundnormal = [source:location]fancymenu:textures/widget/chat_button.png
+  backgroundhovered = [source:location]fancymenu:textures/widget/chat_button_highlighted.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 4
+  [executable_action_instance:11][action_type:paste_to_chat] = true:/time set {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"world_daytime"} - ({"placeholder":"world_daytime"} % 24000) + 18000"}}
+}
+
+element {
+  instance_identifier = 14
+  element_type = custom_button
+  anchor_point = bottom-right
+  width = 25
+  height = 25
+  x = -25
+  y = -65
+  [executable_action_instance:15][action_type:opengui] = chat_options_screen
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 14
+  width = 14
+  height = 14
+  x = 6
+  y = 5
+  source = [source:location]fancymenu:textures/icons/chat/settings.png
+}
+
+element {
+  element_type = custom_button
+  anchor_point = element
+  anchor_point_element = 14
+  width = 25
+  height = 25
+  x = -25
+  label = /
+  [executable_action_instance:16][action_type:opengui] = chat_screen
+}

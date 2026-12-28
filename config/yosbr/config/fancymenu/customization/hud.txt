@@ -1,0 +1,72 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = spiffy_overlay
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 0
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  instance_identifier = 0
+  element_type = scroll_area
+  anchor_point = top-left
+  width = 150
+  height = 64
+  y = 64
+  content_height = 240
+  layout_mode = stack
+  content_padding = 0
+  child_spacing = 0
+}
+
+element {
+  element_type = text_v2
+  anchor_point = top-left
+  parent_container = 0
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"0"}}
+  height = 15
+  y = 22
+  interactable = false
+  source = {"placeholder":"replace_text","values":{"text":"{"placeholder":"crop_text","values":{"text":"{"placeholder":"local","values":{"key":"bedrockreloaded.position"}}","remove_from_start":"0","remove_from_end":"11"}}","search":"Format error: ","replacement":"","use_regex":"false","replace_all":"true"}} {"placeholder":"player_x_coordinate"}, {"placeholder":"player_y_coordinate"}, {"placeholder":"player_z_coordinate"}
+  source_mode = direct
+  auto_line_wrapping = false
+  user_scrolling = false
+  background = true
+  background_padding = 0
+  background_texture = [source:location]fancymenu:textures/widget/black.png
+}
+
+element {
+  element_type = text_v2
+  anchor_point = top-left
+  parent_container = 0
+  advanced_width = {"placeholder":"elementwidth","values":{"id":"0"}}
+  height = 15
+  y = 62
+  interactable = false
+  source = {"placeholder":"replace_text","values":{"text":"{"placeholder":"crop_text","values":{"text":"{"placeholder":"local","values":{"key":"bedrockreloaded.days"}}","remove_from_start":"0","remove_from_end":"3"}}","search":"Format error: ","replacement":"","use_regex":"false","replace_all":"true"}} {"placeholder":"calc","values":{"decimal":"false","expression":"floor({"placeholder":"world_daytime"} / 24000) + 1"}}
+  source_mode = direct
+  auto_line_wrapping = false
+  user_scrolling = false
+  background = true
+  background_padding = 0
+  background_texture = [source:location]fancymenu:textures/widget/black.png
+}
+
+element {
+  element_type = spiffy_vanillalike_effects
+  body_alignment = top_left
+  anchor_point = top-right
+  x = -7
+  y = 4
+}
+
+vanilla_button {
+  instance_identifier = spiffy_effects_dummy
+  is_hidden = true
+}

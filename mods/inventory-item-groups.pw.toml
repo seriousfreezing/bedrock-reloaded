@@ -1,13 +1,13 @@
 name = "Inventory Item Groups"
-filename = "inventory-item-groups-1.5.3-fabric+26.3.jar"
+filename = "inventory-item-groups-1.6+26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/adriDDJt/versions/3mtjAIrF/inventory-item-groups-1.5.3-fabric%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/adriDDJt/versions/fEuTJ5RL/inventory-item-groups-1.6%2B26.4.jar"
 hash-format = "sha512"
-hash = "46ace0f7759695ef0d44f1e12171db50af9d9eaca1a361188637fead90e386fdce9a32048d4d3775149a8818d03b994d23165bb00eadc9beecdaed3bb20e3a30"
+hash = "2fa7d0d82d4234243fc5c4900e5e1cff8948d123d720c1604831be5daf13b3730f3c7061a6c10be5efc21d4b1c8c6f4b4cbee06311c99a1b0e7395a3bc685c01"
 
 [update]
 [update.modrinth]
 mod-id = "adriDDJt"
-version = "3mtjAIrF"
+version = "fEuTJ5RL"

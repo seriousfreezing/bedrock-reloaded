@@ -43,8 +43,8 @@ vanilla_button {
   height = 9
   x = 318
   y = 4
-  backgroundnormal = [source:location]fancymenu:textures/icon/close.png
-  backgroundhovered = [source:location]fancymenu:textures/icon/close_highlighted.png
+  backgroundnormal = [source:location]fancymenu:textures/icons/close.png
+  backgroundhovered = [source:location]fancymenu:textures/icons/close_highlighted.png
   label = 
 }
 

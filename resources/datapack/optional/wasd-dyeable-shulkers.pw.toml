@@ -1,13 +1,13 @@
 name = "WASD Dyeable Shulkers"
-filename = "WASD Dyeable Shulkers V1.4.0 MC_26.3.zip"
+filename = "WASD Dyeable Shulkers V1.4.1 MC_26.4.zip"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/C68etK38/versions/J8KZtbQq/WASD%20Dyeable%20Shulkers%20V1.4.0%20MC_26.3.zip"
+url = "https://cdn.modrinth.com/data/C68etK38/versions/NLOrDInp/WASD%20Dyeable%20Shulkers%20V1.4.1%20MC_26.4.zip"
 hash-format = "sha512"
-hash = "8e679750ccf38d62fea7624a0e5356038991607cd83af5f0dfbdec46e1d8be09232fc024d14c07c694b190bb8521f19ec95c6b44c9906d5eca959731c681ab76"
+hash = "cf0e7d5673ff698e75225d5313fa1ca3fd4b1cf663d7f774efd9c446b2d6f3402682f5bc27596aaeb838aa299fad483762456bc025c0a9297fff716628c404ae"
 
 [update]
 [update.modrinth]
 mod-id = "C68etK38"
-version = "J8KZtbQq"
+version = "NLOrDInp"

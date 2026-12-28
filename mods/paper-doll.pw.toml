@@ -1,13 +1,13 @@
 name = "Paper Doll"
-filename = "paperdoll-v26.3.0-mc26.3.x+fabric.jar"
+filename = "paperdoll-v26.4.1-mc26.4.x+fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/hD0W2Wde/versions/GdHKQeAi/paperdoll-v26.3.0-mc26.3.x%2Bfabric.jar"
+url = "https://cdn.modrinth.com/data/hD0W2Wde/versions/JXj9WkjC/paperdoll-v26.4.1-mc26.4.x%2Bfabric.jar"
 hash-format = "sha512"
-hash = "6641bdb6c4c44261282db79297ebfb27cff1d6d4180bd5f8596ed5637ee38d66b5bda9fffc8d9efeddb704caf15a146a662d27cecfc718c73d2df11f3c22eb54"
+hash = "c792e5d4c6d9e3f93a128060c6ce054d1d0012c1cb11cba509177390546fb7cdca4a451e6d05e35f97c754f49463faeee911f149df7f410936328b4a0c9d9691"
 
 [update]
 [update.modrinth]
 mod-id = "hD0W2Wde"
-version = "GdHKQeAi"
+version = "JXj9WkjC"

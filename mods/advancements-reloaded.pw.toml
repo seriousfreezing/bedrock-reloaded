@@ -1,13 +1,13 @@
 name = "Advancements Reloaded (AdvancementInfo)"
-filename = "advancements_reloaded-0.15.1-fabric-26.3.jar"
+filename = "advancements_reloaded-0.16.0-fabric-26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/tLuRLqpa/versions/TehZqrot/advancements_reloaded-0.15.1-fabric-26.3.jar"
+url = "https://cdn.modrinth.com/data/tLuRLqpa/versions/V2VkeLPP/advancements_reloaded-0.16.0-fabric-26.4.jar"
 hash-format = "sha512"
-hash = "224422b368637ba060df71d849628acb94ce3da8014d04edd92fa2d66a222dbce6919a434b3d98565276cb8c2c65eeb768a639b53d7308eaeadf3a8557937002"
+hash = "7f766d807be65388cda93985ae85fc71341cfef0d5f953220d551603f33b09a31a9842a06734accbfc318ed812716fc39f1bf6510fa53632c6ca23cd7b828d9e"
 
 [update]
 [update.modrinth]
 mod-id = "tLuRLqpa"
-version = "TehZqrot"
+version = "V2VkeLPP"

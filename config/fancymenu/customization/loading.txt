@@ -32,7 +32,7 @@ element {
   height = 14
   x = 125
   y = -35
-  source = [source:location]fancymenu:textures/icon/loading.gif
+  source = [source:location]fancymenu:textures/icons/loading.gif
 }
 
 vanilla_button {

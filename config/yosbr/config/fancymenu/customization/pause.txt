@@ -92,8 +92,8 @@ element {
   width = 24
   height = 24
   x = 32
-  description = {"placeholder":"local","values":{"key":"screen.minepedia.how_to_play"}}
-  [executable_action_instance:0][action_type:opengui] = org.minepedia.screen.MinepediaIndexScreen
+  description = {"placeholder":"local","values":{"key":"bedrockreloaded.howtoplay"}}
+  [executable_action_instance:0][action_type:openlink] = https://minecraft.wiki/
 }
 
 element {
@@ -127,7 +127,7 @@ element {
   height = 7
   x = 9
   y = 8
-  source = [source:location]fancymenu:textures/icon/howto.png
+  source = [source:location]fancymenu:textures/icons/howto.png
 }
 
 element {
@@ -138,7 +138,7 @@ element {
   height = 12
   x = 5
   y = 6
-  source = [source:location]fancymenu:textures/icon/screenshot.png
+  source = [source:location]fancymenu:textures/icons/screenshot.png
 }
 
 vanilla_button {
@@ -188,7 +188,7 @@ element {
   x = -84
   y = 4
   label = {"placeholder":"local","values":{"key":"bedrockreloaded.social"}}
-  [executable_action_instance:10][action_type:opengui] = bedrockreloaded.social
+  [executable_action_instance:10][action_type:opengui] = social_interactions_screen
 }
 
 vanilla_button {
@@ -234,27 +234,7 @@ vanilla_button {
 }
 
 vanilla_button {
-  instance_identifier = 526306
-  is_hidden = true
-}
-
-vanilla_button {
-  instance_identifier = 504348
-  is_hidden = true
-}
-
-vanilla_button {
-  instance_identifier = 502306
-  is_hidden = true
-}
-
-vanilla_button {
-  instance_identifier = 502300
-  is_hidden = true
-}
-
-vanilla_button {
-  instance_identifier = 58970
+  instance_identifier = 454306
   is_hidden = true
 }
 
@@ -265,20 +245,5 @@ vanilla_button {
 
 vanilla_button {
   instance_identifier = 46640
-  is_hidden = true
-}
-
-vanilla_button {
-  instance_identifier = 34970
-  is_hidden = true
-}
-
-vanilla_button {
-  instance_identifier = 24540
-  is_hidden = true
-}
-
-vanilla_button {
-  instance_identifier = 10970
   is_hidden = true
 }

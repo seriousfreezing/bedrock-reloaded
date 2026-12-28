@@ -1,0 +1,13 @@
+name = "DitheringLib"
+filename = "DitheringLib-1.6.0+26.4+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7yMkF0gJ/versions/6MHBvEhk/DitheringLib-1.6.0%2B26.4%2Bfabric.jar"
+hash-format = "sha512"
+hash = "96ab7b74555e90e449fe174a7031c3725784c16e3049cf6f77b33927716ab1400f81ed477f5cbc90ae9779ebc2dadc9a5ffae9fb956c10d1c471d00d25b8205a"
+
+[update]
+[update.modrinth]
+mod-id = "7yMkF0gJ"
+version = "6MHBvEhk"

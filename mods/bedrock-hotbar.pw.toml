@@ -1,0 +1,13 @@
+name = "Bedrock Hotbar"
+filename = "bedrock-hotbar-1.11.5+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/X1OsYLs1/versions/G0resayt/bedrock-hotbar-1.11.5%2B26.4.jar"
+hash-format = "sha512"
+hash = "37ef497a56b2e006efe063c2d8d868c3096d4b96e4dae3e86856ee510a8127bf9a0c2ded71caaeed1109cd20c353e084503dee2b506d78784dde857fc186e3ef"
+
+[update]
+[update.modrinth]
+mod-id = "X1OsYLs1"
+version = "G0resayt"

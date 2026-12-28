@@ -1,0 +1,13 @@
+name = "Shiroi Visuals"
+filename = "Shiroi Visuals 26.3.11.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1QFTrMBL/versions/S1dJoLMC/Shiroi%20Visuals%2026.3.11.zip"
+hash-format = "sha512"
+hash = "0ca05384065efdfa490066b7965abe2c07df75ffb06599fb95f355d992a3355ec4269a6c13dd7b7b043686d0050e2a790861e5cd6cd9c9b837bb7926dacd7b48"
+
+[update]
+[update.modrinth]
+mod-id = "1QFTrMBL"
+version = "S1dJoLMC"

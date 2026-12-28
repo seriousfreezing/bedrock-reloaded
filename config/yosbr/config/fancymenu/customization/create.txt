@@ -12,12 +12,12 @@ customization {
 vanilla_button {
   instance_identifier = cancel_button
   anchor_point = top-left
-  width = 8
-  height = 12
-  x = 4
-  y = 6
-  backgroundnormal = [source:location]fancymenu:textures/icon/back.png
-  backgroundhovered = [source:location]fancymenu:textures/icon/back_highlight.png
+  width = 20
+  height = 20
+  x = 1
+  y = 1
+  backgroundnormal = [source:location]fancymenu:textures/icons/back.png
+  backgroundhovered = [source:location]fancymenu:textures/icons/back_highlighted.png
   label = 
 }
 

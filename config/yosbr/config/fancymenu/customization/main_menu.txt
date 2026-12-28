@@ -91,10 +91,10 @@ element {
   element_type = image
   anchor_point = element
   anchor_point_element = 0
-  width = 61
+  width = 51
   height = 12
-  x = 92
-  source = [source:location]fancymenu:textures/icon/flag.png
+  x = 104
+  source = [source:location]fancymenu:textures/icons/flag.png
 }
 
 element {
@@ -129,7 +129,7 @@ element {
   height = 24
   x = 35
   y = -54
-  [executable_action_instance:7][action_type:opengui] = dev.gdlev.better_screenshots.client.ScreenshotGalleryScreen
+  [executable_action_instance:7][action_type:opengui] = dev.gdlev.lib.impl.mc.screen.dev_gdlev_better_screenshots_ui_ScreenshotGalleryScreen
 }
 
 element {
@@ -170,7 +170,7 @@ element {
   anchor_point = bottom-right
   x = -38
   y = -13
-  source = v{"placeholder":"mcversion"}.0
+  source = {"placeholder":"getvariable","values":{"name":"game_ver"}}
   source_mode = direct
   enable_scrolling = false
   background = true
@@ -189,22 +189,17 @@ vanilla_button {
 }
 
 vanilla_button {
-  instance_identifier = 502370
-  is_hidden = true
-}
-
-vanilla_button {
-  instance_identifier = 478370
-  is_hidden = true
-}
-
-vanilla_button {
   instance_identifier = 454370
   is_hidden = true
 }
 
 vanilla_button {
-  instance_identifier = 0
+  instance_identifier = mc_titlescreen_accessibility_button
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = mc_titlescreen_language_button
   is_hidden = true
 }
 

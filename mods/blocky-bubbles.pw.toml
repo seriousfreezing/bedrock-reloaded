@@ -1,13 +1,13 @@
 name = "Blocky Bubbles"
-filename = "blocky-bubbles-4.1.0+26.3.jar"
+filename = "blocky-bubbles-4.1.1+26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/9pubtjcn/versions/VyAII2HG/blocky-bubbles-4.1.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/9pubtjcn/versions/lvNCmnfp/blocky-bubbles-4.1.1%2B26.4.jar"
 hash-format = "sha512"
-hash = "bae0aebbff9a56f7600325b456c05e91360c8f2c4a922eb0b432d7e95a11201314b04fc0d79b18aa1529b1a783038e283a796ede1ad9034ddb3d253a620ae07d"
+hash = "62dac8f644ba382146cb40c333b360037a32edc7b4c132db498172a1f7ccb6a057dbbdd1d87aeab282764ae28863d0d43d944d528b436f775179c450efcc179e"
 
 [update]
 [update.modrinth]
 mod-id = "9pubtjcn"
-version = "VyAII2HG"
+version = "lvNCmnfp"

@@ -22,7 +22,7 @@ element {
   [loading_requirement_group:0] = [group_mode:or]
   [loading_requirement:is_element_focused][requirement_mode:if_not][group:0][req_id:1] = 504535
   [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if_not][group:0][req_id:2] = 504535
-  source = [source:location]fancymenu:textures/icon/close.png
+  source = [source:location]fancymenu:textures/icons/close.png
 }
 
 element {
@@ -38,7 +38,7 @@ element {
   [loading_requirement_group:1] = [group_mode:or]
   [loading_requirement:is_element_focused][requirement_mode:if][group:1][req_id:1] = 504535
   [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][group:1][req_id:2] = 504535
-  source = [source:location]fancymenu:textures/icon/close_alt.png
+  source = [source:location]fancymenu:textures/icons/close_alt.png
 }
 
 vanilla_button {

@@ -1,13 +1,13 @@
 name = "Command Keys"
-filename = "commandkeys-fabric-3.104.1+26.3.jar"
+filename = "commandkeys-fabric-3.106.0+26.4.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/65UyswbY/versions/rcrd6C2s/commandkeys-fabric-3.104.1%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/65UyswbY/versions/Zg7T2K7z/commandkeys-fabric-3.106.0%2B26.4.1.jar"
 hash-format = "sha512"
-hash = "0b50d8be4a4aca18df9ebd8e5cb9e9261e73567d2ac18385956b5bcd1a6a9715f45b74ae41a619b5e6399de5a1ecc71041fb8a2d0dfe08a5ee3b56b6f1a7c904"
+hash = "9b03397c176b870fa7d379dd6a24d0e45d2ab66f8d71aa3581ff94d3f2f3f58a7c7bbab65ece2f79f12eaa4d4dce5f3b71fd390a7cd64afb5c6ba3bc04d9a3e8"
 
 [update]
 [update.modrinth]
 mod-id = "65UyswbY"
-version = "rcrd6C2s"
+version = "Zg7T2K7z"

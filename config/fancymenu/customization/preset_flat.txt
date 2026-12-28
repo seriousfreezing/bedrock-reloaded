@@ -23,12 +23,12 @@ element {
 vanilla_button {
   instance_identifier = 505972
   anchor_point = top-left
-  width = 8
-  height = 12
-  x = 4
-  y = 6
-  backgroundnormal = [source:location]fancymenu:textures/icon/back.png
-  backgroundhovered = [source:location]fancymenu:textures/icon/back_highlight.png
+  width = 20
+  height = 20
+  x = 1
+  y = 1
+  backgroundnormal = [source:location]fancymenu:textures/icons/back.png
+  backgroundhovered = [source:location]fancymenu:textures/icons/back_highlighted.png
   label = 
 }
 
@@ -37,14 +37,14 @@ element {
   anchor_point = element
   anchor_point_element = 0
   stretch_x = true
-  y = 3
+  y = 4
   interactable = false
   source = ^^^%n%{"placeholder":"local","values":{"key":"selectWorld.create"}}%n%^^^
   source_mode = direct
+  case_mode = upper
   shadow = false
-  scale = 1.5
   enable_scrolling = false
-  base_color = #4c4c4c
+  base_color = #1E1E1F
 }
 
 vanilla_button {

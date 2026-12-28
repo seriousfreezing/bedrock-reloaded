@@ -1,13 +1,13 @@
 name = "Java Trident Killers"
-filename = "trident-killers-1.5.jar"
+filename = "trident-killers-1.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/bvxKNiok/versions/vdAwbVuO/trident-killers-1.5.jar"
+url = "https://cdn.modrinth.com/data/bvxKNiok/versions/gptTgCbh/trident-killers-1.6.jar"
 hash-format = "sha512"
-hash = "c2ac1332a575b835ee8a2a761442415d3d3cd2aa0e3305902a140ab2dcea18070b907208d793fcfe1b9019708743537c1655f7f755984dd0f10a90ad0e9b826f"
+hash = "7818ffd776fb07fc63c48d1bdaca6beece7a306d37938991cec93275738d1f0895173a6451740db41fcc7ed1ae5a79b0087b30f56499e76d26e26cca3d688c00"
 
 [update]
 [update.modrinth]
 mod-id = "bvxKNiok"
-version = "vdAwbVuO"
+version = "gptTgCbh"

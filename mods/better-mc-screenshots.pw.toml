@@ -1,13 +1,13 @@
 name = "Better MC Screenshots"
-filename = "BetterScreenShots-1.12+26.3.jar"
+filename = "BetterScreenShots-1.12+26.4-26.4.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/oRvsIBeW/versions/pMdDuO5z/BetterScreenShots-1.12%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/oRvsIBeW/versions/mgUV7QIh/BetterScreenShots-1.12%2B26.4-26.4.1.jar"
 hash-format = "sha512"
-hash = "575f61ef77f7d2199d48fd66e846d2acc9c70284fb24926121d2bc540a38a15db48d084e83b751170e357e2d75c8083cfd18cd4e31187ee02439b28e4367a1d3"
+hash = "1ad7bb6b32c73c3e2d7b17cd9e5559e2c5b92b5b57a8472bf272fc9c1cb2307d39bb879e27305a2a17a633674af32413a807ec4e0105687284f582e399ebddcf"
 
 [update]
 [update.modrinth]
 mod-id = "oRvsIBeW"
-version = "pMdDuO5z"
+version = "mgUV7QIh"

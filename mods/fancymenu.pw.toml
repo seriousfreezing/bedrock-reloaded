@@ -1,13 +1,13 @@
 name = "FancyMenu"
-filename = "fancymenu_fabric_3.11.0_MC_26.3.jar"
+filename = "fancymenu_fabric_3.11.3_MC_26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Wq5SjeWM/versions/8YMAoxde/fancymenu_fabric_3.11.0_MC_26.3.jar"
+url = "https://cdn.modrinth.com/data/Wq5SjeWM/versions/cLOj8Pui/fancymenu_fabric_3.11.3_MC_26.4.jar"
 hash-format = "sha512"
-hash = "34d7644b2b21d22c3abd137b57e59440add37e19ea4463dff51950fddf50a3890ccfe5a3ded295876ff69a2ef5aac9098118c81feded1785b040e507d0bd36f9"
+hash = "85564505dfca8b962349f8220f8f18047c00d32a74942fd8dcd5d7837de3c4997d4909902179f3b745a662c3613d5d1f20fdc7f3ec810912a006cbf2a6cf59f4"
 
 [update]
 [update.modrinth]
 mod-id = "Wq5SjeWM"
-version = "8YMAoxde"
+version = "cLOj8Pui"

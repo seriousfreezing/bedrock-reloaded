@@ -1,13 +1,13 @@
 name = "Snow"
-filename = "snow-3.0.1+26.3-fabric.jar"
+filename = "snow-3.2.1+26.4-fabric.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/XVnUIUAQ/versions/GjZ80tzy/snow-3.0.1%2B26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/XVnUIUAQ/versions/2a8Ug4uy/snow-3.2.1%2B26.4-fabric.jar"
 hash-format = "sha512"
-hash = "13e68cbac2fb8924df8f1d482f4cb5310770a95a3131ec7c9d138b555967839eb8050042766e87aecfc733800bd91a797204fb7ab7c9a956a4f1c3842b7b5e7c"
+hash = "fd7aa2a4115918941a4f8c0556debd7903a90fafd67da0fdc242672f5d8f0a668576a4da68b82adc712db4ff11138d3ef1fb5e2793e1ccc79d0b7e27fe2e537b"
 
 [update]
 [update.modrinth]
 mod-id = "XVnUIUAQ"
-version = "GjZ80tzy"
+version = "2a8Ug4uy"

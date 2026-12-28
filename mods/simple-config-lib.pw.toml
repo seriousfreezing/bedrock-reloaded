@@ -1,0 +1,13 @@
+name = "Simple Config Lib"
+filename = "simple-config-lib-3.1.1+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PY2YT7QI/versions/3G03dqMu/simple-config-lib-3.1.1%2B26.4.jar"
+hash-format = "sha512"
+hash = "61b13c1634234ab35a8e27356b2131de7c8280f9144549b17394ee91a94d5041dc85ff165855d8e2b2f2918652f65d2053f020c654b1424cb39327fe982b1692"
+
+[update]
+[update.modrinth]
+mod-id = "PY2YT7QI"
+version = "3G03dqMu"
